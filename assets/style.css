@@ -1,0 +1,293 @@
+/* Typography and theme */
+:root {
+  --bg: #fcfcf9;
+  --ink: #182c2a;
+  --body: #3e504f;
+  --muted: #61726f;
+  --rule: #dce4df;
+  --soft: #e6ebe6;
+  --accent: #11695f;
+  --teal: #18776c;
+  --contour: #4b9989;
+  --gold: #bc8646;
+  --wash: #e9f3ef;
+  --serif: Georgia, 'Times New Roman', 'Noto Serif SC', 'Songti SC', STSong, SimSun, serif;
+  --sans: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+  background: var(--bg);
+  color: var(--body);
+  font-family: var(--sans);
+  color-scheme: light;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+}
+:root[data-theme=dark] {
+  color-scheme: dark;
+  --bg: #111d1d;
+  --ink: #ecf3ed;
+  --body: #cad6d2;
+  --muted: #a1b6b1;
+  --rule: #324543;
+  --soft: #283b38;
+  --accent: #89d9c3;
+  --teal: #83d3bd;
+  --contour: #63bca7;
+  --gold: #e7b474;
+  --wash: #203d37;
+}
+* {box-sizing: border-box}
+[hidden], html[lang=en] .zh, html[lang=zh-CN] .en, [data-theme=light] .icon-sun, [data-theme=dark] .icon-moon {display: none!important}
+body, p, h1, h2, h3, ul {margin: 0}
+body {min-width: 300px; line-height: 1.65}
+h1, h2, h3, strong {color: var(--ink)}
+h1, h2 {font-family: var(--serif); font-weight: 650; line-height: 1.28}
+h2 {font-size: 27px; letter-spacing: .035em}
+h3 {font-size: 17px; line-height: 1.53; font-weight: 600}
+html[lang=en] h2 {font-weight: 500; font-size: 30px; letter-spacing: -.025em}
+a {text-decoration: none; color: var(--accent); transition: color .18s}
+button, input {font: inherit; background: none; border: 0; color: inherit; padding: 0}
+button {cursor: pointer}
+:focus-visible {outline: 2px solid var(--teal); outline-offset: 5px; border-radius: 3px}
+::selection {color: var(--bg); background: var(--accent)}
+svg {display: block; flex-shrink: 0}
+.wrap {width: min(1056px,86%); margin: 0 auto}
+.visually-hidden, .skip:not(:focus) {position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap}
+.skip:focus {position: fixed; z-index: 2; left: 15px; top: 10px; padding: 8px; background: var(--bg)}
+.muted {color: var(--muted)}
+.ochre {fill: var(--gold)}
+/* Masthead */
+header {border-bottom: 1px solid var(--rule); background: var(--bg); position: sticky; z-index: 1; top: 0}
+html {scroll-padding-top: 85px}
+.bar, .brand, nav, .prefs, .prefs button, .links, .links a, .scholar, footer, footer a, .section-head a, .search {display: flex; align-items: center}
+.bar {height: 78px; gap: 33px}
+.brand {margin-right: auto; gap: 12px; color: var(--ink); font: 600 23px/1 var(--serif); letter-spacing: -.038em}
+.brand svg {width: 43px; color: var(--accent)}
+nav {gap: 35px; height: 100%}
+nav a {display: flex; align-items: center; position: relative; height: 100%; font-weight: 500; font-size: 15px; color: var(--body)}
+nav [aria-current] {color: var(--accent); font-weight: 600}
+nav [aria-current]:after {content: ''; position: absolute; inset: auto 0 -1px; height: 2px; background: currentColor}
+.prefs {position: relative; padding-left: 30px; gap: 17px; color: var(--ink)}
+.prefs:before {content: ''; width: 1px; height: 19px; position: absolute; left: 0; background: var(--rule)}
+.prefs button {gap: 7px; min-height: 44px; font-weight: 500; font-size: 15px}
+#language svg {width: 18px}
+#theme {width: 36px; justify-content: center; margin-right: -8px}
+#theme svg {width: 21px; height: 21px}
+nav a:hover, .prefs button:hover, .brand:hover, footer a:hover {color: var(--accent)}
+/* Profile */
+.hero {display: grid; grid-template-columns: 58% 42%; align-items: center; padding-block: 34px 36px}
+.identity {padding-right: 15px}
+h1 {font-size: clamp(48px,4.45vw,62px); letter-spacing: .055em}
+.other-name {font-size: .58em; font-weight: 400; letter-spacing: -.03em; color: var(--muted); margin-left: 5px}
+html[lang=en] h1 {font-weight: 500; letter-spacing: -.039em}
+html[lang=en] .other-name {font-size: .52em; font-weight: 500; letter-spacing: .055em}
+.affiliation {margin-top: 12px; color: var(--accent); font-weight: 500; font-size: 18px; letter-spacing: .02em}
+.affiliation i {display: inline-block; width: 4px; height: 4px; margin: 0 8px; background: currentColor; border-radius: 50%; vertical-align: .23em}
+.intro {font-size: 16.5px; letter-spacing: .032em; line-height: 2; max-width: 575px; margin-top: 20px; text-wrap: pretty}
+.intro strong {font-weight: 600}
+html[lang=en] .affiliation {font-size: 17px; letter-spacing: 0}
+html[lang=en] .intro {letter-spacing: .002em; line-height: 1.8}
+.links {margin-top: 24px; gap: 28px; flex-wrap: wrap}
+.links a, .scholar {display: inline-flex; gap: 8px; font-size: 15.5px; line-height: 1.7; font-weight: 500}
+.links .icon, .scholar .icon {width: 19px; height: 19px}
+.icon-scholar {width: 22px!important; height: 22px!important}
+.links a:hover, .scholar:hover, .section-head a:hover, .activity a:hover, .details a:hover, .reference h3 a:hover {text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px}
+.portrait {isolation: isolate; position: relative; display: grid; place-items: center; width: 100%; aspect-ratio: 1.25}
+.field {position: absolute; z-index: -1; width: 112%; height: auto; color: var(--contour); pointer-events: none; transform: translateY(-2%)}
+.photo {width: 52.5%; aspect-ratio: 1; border-radius: 50%; background: white; overflow: hidden; box-shadow: 0 0 0 1px #467c7029, 0 8px 32px #12332c12; position: relative}
+.photo img {display: block; position: absolute; width: 89%; height: auto; top: 0; left: 5.5%}
+[data-theme=dark] .photo {filter: brightness(.89)}
+/* Home sections */
+.block {border-top: 1px solid var(--rule); padding: 39px 0 44px}
+.section-head {display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 26px}
+.section-head a {font-size: 15px; gap: 8px; font-weight: 500}
+.section-head .icon {width: 18px}
+.interests {display: grid; grid-template-columns: repeat(3,1fr); gap: clamp(42px,5.2vw,84px)}
+.interests > div {position: relative}
+.interests > div+div:before {content: ''; position: absolute; top: 7px; bottom: 3px; left: clamp(-42px,-2.6vw,-21px); width: 1px; background: var(--soft)}
+.diagram {width: 76px; height: 54px; color: var(--teal); margin: 0 0 14px -3px}
+.interests h3 {font-size: 18px; letter-spacing: .012em; text-wrap: balance}
+.interests p, .degree p {margin-top: 9px; color: var(--body); line-height: 1.9; font-size: 15.5px; text-wrap: pretty}
+html[lang=en] .interests p {line-height: 1.72}
+html[lang=en] .interests h3 {letter-spacing: 0}
+.degree {display: flex; align-items: center; gap: 21px}
+.degree+.degree {margin-top: 22px}
+.cap {flex-shrink: 0; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--wash); color: var(--accent)}
+.cap .icon {width: 25px; height: 25px; stroke-width: 1.4}
+.degree p {line-height: 1.55; margin-top: 4px; color: var(--muted)}
+.dates, time {color: var(--muted); font-variant-numeric: tabular-nums; font-size: 15px}
+.dates {margin-left: auto; flex-shrink: 0}
+.milestones {display: grid; grid-template-columns: 1fr 1fr; gap: 75px; padding-bottom: 60px}
+.honors ul {list-style: none; padding: 0}
+.honors li {display: flex; align-items: baseline; gap: 22px; margin-bottom: 14px}
+.activity section+section {margin-top: 30px}
+.activity .section-head {margin-bottom: 14px}
+.activity .muted {font-size: 14px; margin-top: 4px}
+.icon-external {display: inline-block; width: .85em; height: .85em; vertical-align: -.025em; color: var(--teal); stroke-width: 2}
+footer {border-top: 1px solid var(--rule); justify-content: space-between; color: var(--muted); font-size: 14px; padding: 24px 0 35px}
+footer a {gap: 8px; color: inherit}
+footer .icon {width: 16px}
+/* Bibliography */
+.pub-top, .controls, .filters {display: flex; justify-content: space-between; align-items: center}
+.pub-top {padding: 67px 0 40px}
+.pub-top h1 {font-size: clamp(42px,4vw,54px)}
+.controls {border-bottom: 1px solid var(--rule); padding-bottom: 25px; gap: 22px}
+.filters {gap: 10px; justify-content: flex-start}
+.filters button, #reset {padding: 7px 14px; line-height: 1.6; font-weight: 500; font-size: 15px; border-radius: 6px}
+.filters button[aria-pressed=true], #reset {background: var(--accent); color: var(--bg)}
+.filters button[aria-pressed=false]:hover {background: var(--wash); color: var(--accent)}
+.search {border: 1px solid var(--rule); height: 42px; width: 282px; padding: 0 14px; border-radius: 7px; gap: 10px; color: var(--muted); font-size: 14px}
+.search:focus-within {border-color: var(--accent)}
+.search svg {width: 18px}
+.search input {outline: none; width: 100%; min-width: 0; height: 100%; color: var(--ink)}
+.search input::placeholder {color: var(--muted)}
+.bibliography {padding-bottom: 50px}
+.year {display: grid; grid-template-columns: 120px 1fr; padding: 42px 0}
+.year+.year {border-top: 1px solid var(--rule)}
+.year h2, html[lang=en] .year h2 {color: var(--accent); letter-spacing: -.035em; font-size: 32px; font-weight: 400; line-height: 1}
+.paper {display: grid; grid-template-columns: 104px 1fr; gap: 23px}
+.paper:not([hidden]) ~ .paper {border-top: 1px solid var(--soft); margin-top: 24px; padding-top: 24px}
+.venue {display: flex; flex-direction: column; align-items: center; font-size: 13px; gap: 7px; color: var(--muted); margin-top: 2px}
+.venue > span:first-child {background: var(--wash); color: var(--accent); width: 100%; padding: 4px 0; font-size: 14px; line-height: 1.6; border-radius: 5px; font-weight: 600; text-align: center}
+.reference h3 {font-weight: 600; font-size: 18px; line-height: 1.46; text-wrap: balance}
+.reference h3 a {color: var(--ink)}
+.reference h3 a:hover {color: var(--accent)}
+.byline {font-size: 15px; margin-top: 6px}
+.byline strong {font-weight: 650; color: var(--ink)}
+.details {font-size: 14px; margin-top: 4px; color: var(--muted)}
+.details a {font-weight: 600}
+#empty {min-height: 46vh; text-align: center; padding-top: 45px}
+#reset {margin-top: 20px}
+@media (max-width: 1100px) {
+  .wrap {width: 88%}
+  .hero {padding-block: 46px}
+  .portrait {width: 101%}
+  .intro {font-size: 16px; letter-spacing: 0; line-height: 1.9}
+  .links {gap: 20px}
+  .interests {gap: 42px}
+  .interests > div+div:before {left: -21px}
+  .interests h3 {font-size: 17px}
+  .interests p {font-size: 15px}
+  .milestones {gap: 40px}
+  .year {grid-template-columns: 90px 1fr}
+  .controls {flex-wrap: wrap}
+}
+@media (max-width: 850px) {
+  .wrap {width: 90%}
+  .hero {grid-template-columns: 61% 39%}
+  .photo {width: 59%}
+  .bar {gap: 22px}
+  .prefs {padding-left: 22px; gap: 12px}
+  nav {gap: 24px}
+  .affiliation {font-size: 16px}
+  .links {gap: 10px 18px}
+  .links a {font-size: 14px; gap: 5px}
+  .interests {gap: 32px}
+  html[lang=zh-CN] .interests h3 {font-size: clamp(15px,2.04vw,17px); letter-spacing: 0}
+  .interests > div+div:before {left: -16px}
+  .degree {gap: 12px}
+  .degree h3 {font-size: 16px}
+  .degree p,.dates {font-size: 14px}
+  .year {display: block; padding-block: 31px}
+  .year h2 {margin-bottom: 23px}
+  .filters {gap: 4px}
+  .filters button {padding: 7px 10px}
+  .search {width: 230px}
+}
+@media (max-width: 730px) {
+  .wrap {width: min(89%,560px)}
+  .bar {height: 65px; gap: 18px}
+  .brand {font-size: 20px; gap: 7px}
+  .brand svg {width: 36px}
+  nav {gap: 16px}
+  .prefs {padding-left: 15px; gap: 10px}
+  .prefs #language svg {display: none}
+  .prefs button,nav a {font-size: 14px}
+  .hero {display: flex; flex-direction: column-reverse; padding: 19px 0 35px; gap: 21px}
+  .identity {padding: 0; text-align: center}
+  .portrait {width: min(81%,296px); aspect-ratio: 1.3}
+  .photo {width: 51%}
+  h1 {font-size: 40px}
+  html[lang=en] h1 {font-size: 42px}
+  .affiliation, html[lang=en] .affiliation {margin-top: 9px; font-size: 15.5px; text-wrap: balance}
+  .affiliation i {margin: 0 3px}
+  .intro {text-align: left; font-size: 15.5px; line-height: 1.9; margin-top: 18px}
+  .links {margin-top: 18px; justify-content: center}
+  h2 {font-size: 23px}
+  html[lang=en] h2 {font-size: 26px}
+  .block {padding: 31px 0 35px}
+  .section-head {margin-bottom: 21px}
+  .section-head a {font-size: 14px; gap: 4px}
+  .interests {grid-template-columns: 1fr; gap: 24px}
+  html[lang=zh-CN] .interests h3 {font-size: 17px}
+  .interests > div {display: grid; grid-template-columns: 62px 1fr; column-gap: 18px}
+  .interests > div+div:before {display: none}
+  .diagram {grid-row: span 2; width: 62px; height: 46px; margin: 0}
+  .interests p {margin-top: 5px; line-height: 1.76}
+  .degree {display: grid; grid-template-columns: 40px 1fr; gap: 3px 16px}
+  .cap {height: 40px; width: 40px}
+  .cap svg.icon {width: 22px}
+  .dates {grid-column: 2; margin-left: 0}
+  .milestones {grid-template-columns: 1fr; gap: 19px; font-size: 15px}
+  .pub-top {padding: 35px 0 24px}
+  .pub-top h1, html[lang=en] .pub-top h1 {font-size: 34px}
+  .pub-top .scholar {font-size: 14px; gap: 5px}
+  .controls {flex-direction: column-reverse; align-items: stretch; gap: 18px; padding-bottom: 20px}
+  .search {width: 100%}
+  .filters {gap: 4px; flex-wrap: wrap}
+  .filters button {font-size: 14px}
+  .paper {display: block}
+  .venue {flex-direction: row; margin: 0 0 9px; gap: 12px}
+  .venue > span:first-child {width: auto; padding: 2px 10px; font-size: 13px}
+  .reference h3 {font-size: 17px}
+  .byline {font-size: 14px}
+  .details {font-size: 13.5px}
+  .bibliography {padding-bottom: 15px}
+}
+@media (max-width: 560px) {
+  .bar {gap: 14px}
+  .brand svg {width: 35px}
+  .brand span {display: none}
+  .prefs {gap: 9px; padding-left: 14px}
+  .links {gap: 8px 14px}
+  .links a {gap: 5px; font-size: 13.5px}
+  .links .icon {width: 16px; height: 16px}
+  .links .icon-scholar {width: 19px!important; height: 19px!important}
+  .filters button {padding: 6px 9px}
+  html[lang=en] .filters {gap: 0; justify-content: space-between}
+  html[lang=en] .filters button {font-size: 13px; padding: 9px 5px}
+  html[lang=en] .featured .section-head {align-items: baseline; flex-wrap: wrap}
+  html[lang=en] .featured h2 {font-size: 22px}
+  html[lang=en] .featured .section-head a {font-size: 13px}
+}
+@media (max-width: 410px) {
+  .links {gap: 7px 12px}
+  .links a {font-size: 13px}
+  .interests > div {grid-template-columns: 55px 1fr; column-gap: 13px}
+  .interests h3,html[lang=zh-CN] .interests h3 {font-size: 16px}
+  .diagram {width: 54px}
+  .pub-top h1,html[lang=en] .pub-top h1 {font-size: 29px}
+  .filters button {padding: 6px 7px}
+}
+@media (max-width: 370px) {
+  .links a:first-child {width: 100%; justify-content: center}
+  .prefs:before {display: none}
+  .prefs {padding: 0; gap: 6px}
+  nav {gap: 12px}
+  .pub-top .icon-scholar {display: none}
+  html[lang=en] .filters button {padding: 9px 3px; font-size: 12.5px}
+  html[lang=en] h1 {font-size: 36px}
+  .interests > div {grid-template-columns: 41px 1fr}
+  .diagram {width: 41px; height: 36px}
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {scroll-behavior: auto}
+  a {transition: none}
+}
+@media print {
+  header, footer, .controls, .section-head a, .field {display: none}
+  :root {--ink: black!important; --bg: white!important; --body: #222!important; --muted: #444!important; --accent: #124e43!important; color-scheme: light!important}
+  .wrap {width: 100%}
+  .paper, .degree, .milestones {break-inside: avoid}
+  .year {display: block}
+  .year h2 {margin-bottom: 24px; break-after: avoid}
+}

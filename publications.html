@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="zh-CN" data-page="publications">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>论文发表 · Taoran Wu</title>
+  <meta name="description" content="吴陶然的学术论文与预印本。Publications by Taoran Wu on reachability analysis, safety verification and safe learning.">
+  <meta property="og:title" content="论文发表 · Taoran Wu">
+  <meta property="og:url" content="https://taoranwu.github.io/publications.html">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://taoranwu.github.io/assets/taoran-wu.webp">
+  <link rel="canonical" href="https://taoranwu.github.io/publications.html">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const query = new URLSearchParams(location.search);
+      let lang, theme;
+      try {
+        lang = localStorage.getItem('lang');
+        theme = localStorage.getItem('theme');
+      } catch {}
+      if (['en','zh-CN'].includes(query.get('lang'))) lang = query.get('lang');
+      if (['light','dark'].includes(query.get('theme'))) theme = query.get('theme');
+      if (lang === 'en') root.lang = lang;
+      root.dataset.theme = theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      if (theme) root.dataset.manual = 'true';
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main"><span lang="zh-CN" class="zh">跳至正文</span><span lang="en" class="en">Skip to content</span></a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html" aria-label="Taoran Wu"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 46" fill="none" aria-hidden="true">
+  <g stroke="currentColor" stroke-width="1.85">
+    <ellipse cx="25" cy="23" rx="22" ry="9.5" transform="rotate(-68 25 23)"/><ellipse cx="25" cy="23" rx="22" ry="9.5" transform="rotate(-47 25 23)"/><ellipse cx="25" cy="23" rx="22" ry="9.5" transform="rotate(-26 25 23)"/><ellipse cx="25" cy="23" rx="22" ry="9.5" transform="rotate(-5 25 23)"/><ellipse cx="25" cy="23" rx="22" ry="9.5" transform="rotate(16 25 23)"/>
+  </g>
+</svg><span>Taoran Wu</span></a>
+      <nav>
+        <a href="index.html"><span lang="zh-CN" class="zh">首页</span><span lang="en" class="en">Home</span></a>
+        <a href="publications.html" aria-current="page"><span lang="zh-CN" class="zh">论文发表</span><span lang="en" class="en">Publications</span></a>
+      </nav>
+      <div class="prefs">
+        <button type="button" id="language" data-cn="Switch to English" data-en="切换至中文"><svg aria-hidden="true" class="icon icon-language" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/></svg><span lang="zh-CN" class="zh"><span lang="en">English</span></span><span lang="en" class="en"><span lang="zh-CN">中文</span></span></button>
+        <button type="button" id="theme"><svg aria-hidden="true" class="icon icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 13.7A9.1 9.1 0 0 1 10.3 3 9.1 9.1 0 1 0 21 13.7Z"/></svg><svg aria-hidden="true" class="icon icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.3"/><path d="M12 1v2.5m0 17V23M1 12h2.5m17 0H23M4.2 4.2 6 6m12 12 1.8 1.8m0-15.6L18 6M6 18l-1.8 1.8"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+  <div class="pub-top">
+    <h1><span lang="zh-CN" class="zh">论文发表</span><span lang="en" class="en">Publications</span></h1>
+    <a href="https://scholar.google.com/citations?user=IxOQoFMAAAAJ" target="_blank" rel="noopener noreferrer" class="scholar"><svg aria-hidden="true" class="icon icon-scholar" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m1 9 11-5L23 9l-11 5z" fill="currentColor"/><path d="M5.5 12.8v4q6.5 4.5 13 0v-4M22.5 10v6.5"/></svg>Google Scholar</a>
+  </div>
+  <div class="controls">
+    <div class="filters" role="group" data-cn="论文类别" data-en="Publication type">
+      <button type="button" data-filter="all" aria-pressed="true"><span lang="zh-CN" class="zh">全部</span><span lang="en" class="en">All</span></button>
+      <button type="button" data-filter="journal" aria-pressed="false"><span lang="zh-CN" class="zh">期刊</span><span lang="en" class="en">Journals</span></button>
+      <button type="button" data-filter="conference" aria-pressed="false"><span lang="zh-CN" class="zh">会议</span><span lang="en" class="en">Conferences</span></button>
+      <button type="button" data-filter="chapter" aria-pressed="false"><span lang="zh-CN" class="zh">书籍章节</span><span lang="en" class="en">Chapters</span></button>
+      <button type="button" data-filter="preprint" aria-pressed="false"><span lang="zh-CN" class="zh">预印本</span><span lang="en" class="en">Preprints</span></button>
+    </div>
+    <label class="search"><svg aria-hidden="true" class="icon icon-search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input type="search" id="search" autocomplete="off" data-cn="搜索论文、作者或年份" data-en="Search papers, authors or years"></label>
+  </div>
+  <div id="results" class="visually-hidden" role="status"></div>
+  <div class="bibliography">
+    <section class="year" data-year="2026">
+      <h2>2026</h2>
+      <div><article class="paper" data-type="journal">
+    <div class="venue"><span>IEEE TAC</span><span lang="zh-CN" class="zh">期刊</span><span lang="en" class="en">Journal</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://doi.org/10.1109/TAC.2026.3740650" target="_blank" rel="noopener noreferrer" class="">Controlled Reach-Avoid Set Computation for Discrete-Time Polynomial Systems via Convex Optimization <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline"><strong>Taoran Wu</strong>, Yiling Xue, Dejin Ren, Arvind Easwaran, Martin Fränzle, Bai Xue</p>
+      <p class="details">IEEE Transactions on Automatic Control · <a href="https://arxiv.org/abs/2506.06679" target="_blank" rel="noopener noreferrer" class="">arXiv</a></p>
+    </div>
+  </article>
+      <article class="paper" data-type="conference">
+    <div class="venue"><span>ICML</span><span lang="zh-CN" class="zh">会议</span><span lang="en" class="en">Conference</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://proceedings.mlr.press/v306/pan26n.html" target="_blank" rel="noopener noreferrer" class="">Stochastic Minimum-Cost Reach-Avoid Reinforcement Learning <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline">Jingduo Pan, <strong>Taoran Wu</strong>, Yiling Xue, Bai Xue</p>
+      <p class="details">International Conference on Machine Learning · <a href="https://arxiv.org/abs/2605.11975" target="_blank" rel="noopener noreferrer" class="">arXiv</a></p>
+    </div>
+  </article>
+      <article class="paper" data-type="conference">
+    <div class="venue"><span>HSCC</span><span lang="zh-CN" class="zh">会议</span><span lang="en" class="en">Conference</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://doi.org/10.1145/3801146.3805678" target="_blank" rel="noopener noreferrer" class="">PAC Finite-Time Safety Guarantees for Stochastic Systems with Unknown Disturbance Distributions <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline"><strong>Taoran Wu</strong>, Dominik Wagner, Luke Ong, Bai Xue</p>
+      <p class="details">ACM International Conference on Hybrid Systems: Computation and Control · <a href="https://arxiv.org/abs/2603.01918" target="_blank" rel="noopener noreferrer" class="">arXiv</a></p>
+    </div>
+  </article>
+      <article class="paper" data-type="conference">
+    <div class="venue"><span>IFAC</span><span lang="zh-CN" class="zh">会议</span><span lang="en" class="en">Conference</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://arxiv.org/abs/2504.01638" target="_blank" rel="noopener noreferrer" class="">Convex Computations for Controlled Safety Invariant Sets of Black-Box Discrete-Time Dynamical Systems <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline"><strong>Taoran Wu</strong>, Yiling Xue, Jingduo Pan, Dejin Ren, Arvind Easwaran, Bai Xue</p>
+      <p class="details">IFAC World Congress</p>
+    </div>
+  </article>
+      <article class="paper" data-type="journal">
+    <div class="venue"><span>SCP</span><span lang="zh-CN" class="zh">期刊</span><span lang="en" class="en">Journal</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://doi.org/10.1016/j.scico.2026.103498" target="_blank" rel="noopener noreferrer" class="">PyBDR: Design and Usage of a Toolkit for Set-Boundary Based Reachability Analysis <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline"><strong>Taoran Wu</strong>, Jianqiang Ding, Zhen Liang, Shankar A. Deka, Bai Xue</p>
+      <p class="details">Science of Computer Programming · <a href="https://github.com/ASAG-ISCAS/PyBDR" target="_blank" rel="noopener noreferrer" class=""><span lang="zh-CN" class="zh">代码</span><span lang="en" class="en">Code</span></a></p>
+    </div>
+  </article>
+      <article class="paper" data-type="conference">
+    <div class="venue"><span>AAAI</span><span lang="zh-CN" class="zh">会议</span><span lang="en" class="en">Conference</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://doi.org/10.1609/aaai.v40i42.40890" target="_blank" rel="noopener noreferrer" class="">Efficient Verification and Falsification of ReLU Neural Barrier Certificates <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline">Dejin Ren, Yiling Xue, <strong>Taoran Wu</strong>, Bai Xue</p>
+      <p class="details">AAAI Conference on Artificial Intelligence</p>
+    </div>
+  </article>
+      <article class="paper" data-type="journal">
+    <div class="venue"><span>SCL</span><span lang="zh-CN" class="zh">期刊</span><span lang="en" class="en">Journal</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://doi.org/10.1016/j.sysconle.2026.106357" target="_blank" rel="noopener noreferrer" class="">Converse Barrier Certificates for Finite-Time Safety Verification of Continuous-Time Perturbed Deterministic Systems <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline">Yonghan Li, Chenyu Wu, <strong>Taoran Wu</strong>, Shijie Wang, Bai Xue</p>
+      <p class="details">Systems &amp; Control Letters</p>
+    </div>
+  </article>
+      <article class="paper" data-type="chapter">
+    <div class="venue"><span>Springer</span><span lang="zh-CN" class="zh">书籍章节</span><span lang="en" class="en">Chapter</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://doi.org/10.1007/978-3-032-16855-9_10" target="_blank" rel="noopener noreferrer" class="">Provable Reach-Avoid Controllers Synthesis for Deterministic Discrete-Time Systems Based on Convex Computations of Controlled Reach-Avoid Sets <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline">Jianqiang Ding, <strong>Taoran Wu</strong>, Yuping Qian, Lijun Zhang, Shankar A. Deka, Bai Xue</p>
+      <p class="details">Design and Verification of Cyber-Physical Systems: From Theory to Applications</p>
+    </div>
+  </article>
+      <article class="paper" data-type="preprint">
+    <div class="venue"><span>arXiv</span><span lang="zh-CN" class="zh">预印本</span><span lang="en" class="en">Preprint</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://arxiv.org/abs/2611.28676" target="_blank" rel="noopener noreferrer" class="">PAC Infinite-Time Safety Guarantees for Stochastic Systems with Unknown Probabilistic Distributions <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline"><strong>Taoran Wu</strong>, C.-H. Luke Ong, Bai Xue</p>
+      <p class="details">arXiv 2611.28676</p>
+    </div>
+  </article>
+      <article class="paper" data-type="preprint">
+    <div class="venue"><span>arXiv</span><span lang="zh-CN" class="zh">预印本</span><span lang="en" class="en">Preprint</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://arxiv.org/abs/2610.27726" target="_blank" rel="noopener noreferrer" class="">Anytime-Valid Runtime Monitoring of Learned Barrier Certificates <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline">Zhipeng Cao, <strong>Taoran Wu</strong>, Weiru Cui, Luke Ong, Bai Xue</p>
+      <p class="details">arXiv 2610.27726</p>
+    </div>
+  </article>
+      <article class="paper" data-type="preprint">
+    <div class="venue"><span>Preprints</span><span lang="zh-CN" class="zh">预印本</span><span lang="en" class="en">Preprint</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://www.preprints.org/manuscript/202610.2109" target="_blank" rel="noopener noreferrer" class="">Statistical Certification of Neural Barrier Functions for Invariance and Reach-Avoidance in Learning-Enabled Systems <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline">Zhipeng Cao, Nikolaus Vertovec, Luke Ong, <strong>Taoran Wu</strong>, Bai Xue</p>
+      <p class="details">Preprints.org</p>
+    </div>
+  </article>
+      <article class="paper" data-type="preprint">
+    <div class="venue"><span>arXiv</span><span lang="zh-CN" class="zh">预印本</span><span lang="en" class="en">Preprint</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://arxiv.org/abs/2605.24463" target="_blank" rel="noopener noreferrer" class="">Cost-Aware Adaptive Conformal Inference for Runtime Assurance in Dynamic Environments <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline"><strong>Taoran Wu</strong>, Jingduo Pan, Luke Ong, Bai Xue</p>
+      <p class="details">arXiv 2605.24463</p>
+    </div>
+  </article></div>
+    </section>
+    <section class="year" data-year="2025">
+      <h2>2025</h2>
+      <div><article class="paper" data-type="journal">
+    <div class="venue"><span>NN</span><span lang="zh-CN" class="zh">期刊</span><span lang="en" class="en">Journal</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://doi.org/10.1016/j.neunet.2024.106949" target="_blank" rel="noopener noreferrer" class="">BIRDNN: Behavior-Imitation Based Repair for Deep Neural Networks <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline">Zhen Liang, <strong>Taoran Wu</strong>, Changyuan Zhao, Wanwei Liu, Bai Xue, Wenjing Yang, Ji Wang, Wanrong Huang</p>
+      <p class="details">Neural Networks</p>
+    </div>
+  </article>
+      <article class="paper" data-type="conference">
+    <div class="venue"><span>IJCNN</span><span lang="zh-CN" class="zh">会议</span><span lang="en" class="en">Conference</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://doi.org/10.1109/IJCNN64981.2025.11229082" target="_blank" rel="noopener noreferrer" class="">UR4NNV: Neural Network Verification, Under-approximation Reachability Works! <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline">Zhen Liang, <strong>Taoran Wu</strong>, Ran Zhao, Bai Xue, Ji Wang, Wenjing Yang, Shaojun Deng, Wanwei Liu</p>
+      <p class="details">International Joint Conference on Neural Networks</p>
+    </div>
+  </article>
+      <article class="paper" data-type="conference">
+    <div class="venue"><span>CCC</span><span lang="zh-CN" class="zh">会议</span><span lang="en" class="en">Conference</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://doi.org/10.23919/CCC64809.2025.11179053" target="_blank" rel="noopener noreferrer" class="">Reach-Avoid Verification for Discrete-Time Systems via k-inductive Principle <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline">Dejin Ren, <strong>Taoran Wu</strong>, Ji Wang, Bai Xue</p>
+      <p class="details">Chinese Control Conference</p>
+    </div>
+  </article>
+      <article class="paper" data-type="preprint">
+    <div class="venue"><span>arXiv</span><span lang="zh-CN" class="zh">预印本</span><span lang="en" class="en">Preprint</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://arxiv.org/abs/2512.05549" target="_blank" rel="noopener noreferrer" class="">PAC One-Step Safety Certification for Black-Box Discrete-Time Stochastic Systems <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline"><strong>Taoran Wu</strong>, Dominik Wagner, Jingduo Pan, Luke Ong, Arvind Easwaran, Bai Xue</p>
+      <p class="details">arXiv 2512.05549</p>
+    </div>
+  </article></div>
+    </section>
+    <section class="year" data-year="2024">
+      <h2>2024</h2>
+      <div><article class="paper" data-type="conference">
+    <div class="venue"><span>ACC</span><span lang="zh-CN" class="zh">会议</span><span lang="en" class="en">Conference</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://doi.org/10.23919/ACC60939.2024.10644778" target="_blank" rel="noopener noreferrer" class="">Reach-Avoid Analysis for Sampled-Data Systems with Measurement Uncertainties <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline"><strong>Taoran Wu</strong>, Dejin Ren, Shuyuan Zhang, Lei Wang, Bai Xue</p>
+      <p class="details">American Control Conference</p>
+    </div>
+  </article>
+      <article class="paper" data-type="conference">
+    <div class="venue"><span>FM</span><span lang="zh-CN" class="zh">会议</span><span lang="en" class="en">Conference</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://doi.org/10.1007/978-3-031-71177-0_10" target="_blank" rel="noopener noreferrer" class="">PyBDR: Set-Boundary Based Reachability Analysis Toolkit in Python <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline">Jianqiang Ding, <strong>Taoran Wu</strong>, Zhen Liang, Bai Xue</p>
+      <p class="details">International Symposium on Formal Methods · <a href="https://github.com/ASAG-ISCAS/PyBDR" target="_blank" rel="noopener noreferrer" class=""><span lang="zh-CN" class="zh">代码</span><span lang="en" class="en">Code</span></a></p>
+    </div>
+  </article>
+      <article class="paper" data-type="conference">
+    <div class="venue"><span>CAV</span><span lang="zh-CN" class="zh">会议</span><span lang="en" class="en">Conference</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://doi.org/10.1007/978-3-031-65633-0_14" target="_blank" rel="noopener noreferrer" class="">Inner-Approximate Reachability Computation via Zonotopic Boundary Analysis <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline">Dejin Ren, Zhen Liang, Chenyu Wu, Jianqiang Ding, <strong>Taoran Wu</strong>, Bai Xue</p>
+      <p class="details">International Conference on Computer Aided Verification</p>
+    </div>
+  </article>
+      <article class="paper" data-type="conference">
+    <div class="venue"><span>ACC</span><span lang="zh-CN" class="zh">会议</span><span lang="en" class="en">Conference</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://doi.org/10.23919/ACC60939.2024.10644417" target="_blank" rel="noopener noreferrer" class="">An Iterative Method for Computing Controlled Reach-Avoid Sets <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline">Dejin Ren, <strong>Taoran Wu</strong>, Bai Xue</p>
+      <p class="details">American Control Conference</p>
+    </div>
+  </article>
+      <article class="paper" data-type="journal">
+    <div class="venue"><span>JOS</span><span lang="zh-CN" class="zh">期刊</span><span lang="en" class="en">Journal</span></div>
+    <div class="reference">
+      <h3><a href="https://rjxb.alljournals.cn/jos/article/pdf/7061" target="_blank" rel="noopener noreferrer" class=""><span lang="zh-CN" class="zh">深度神经网络修复策略综述</span><span lang="en" class="en">Survey on Repair Strategies for Deep Neural Network</span> <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline"><span lang="zh-CN" class="zh">梁震, 刘万伟, <strong>吴陶然</strong>, 薛白, 王戟, 杨文婧</span><span lang="en" class="en">Zhen Liang, Wanwei Liu, <strong>Taoran Wu</strong>, Bai Xue, Ji Wang, Wenjing Yang</span></p>
+      <p class="details"><span lang="zh-CN" class="zh">软件学报</span><span lang="en" class="en">Journal of Software</span></p>
+    </div>
+  </article>
+      <article class="paper" data-type="preprint">
+    <div class="venue"><span>arXiv</span><span lang="zh-CN" class="zh">预印本</span><span lang="en" class="en">Preprint</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://arxiv.org/abs/2404.09007" target="_blank" rel="noopener noreferrer" class="">A Framework for Safe Probabilistic Invariance Verification of Stochastic Dynamical Systems <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline"><strong>Taoran Wu</strong>, Yiqing Yu, Bican Xia, Ji Wang, Bai Xue</p>
+      <p class="details">arXiv 2404.09007</p>
+    </div>
+  </article></div>
+    </section>
+    <section class="year" data-year="2023">
+      <h2>2023</h2>
+      <div><article class="paper" data-type="conference">
+    <div class="venue"><span>CDC</span><span lang="zh-CN" class="zh">会议</span><span lang="en" class="en">Conference</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://doi.org/10.1109/CDC49753.2023.10383410" target="_blank" rel="noopener noreferrer" class="">Safe Probabilistic Invariance Verification for Stochastic Discrete-Time Dynamical Systems <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline">Yiqing Yu, <strong>Taoran Wu</strong>, Bican Xia, Ji Wang, Bai Xue</p>
+      <p class="details">IEEE Conference on Decision and Control</p>
+    </div>
+  </article>
+      <article class="paper" data-type="journal">
+    <div class="venue"><span>FITEE</span><span lang="zh-CN" class="zh">期刊</span><span lang="en" class="en">Journal</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://doi.org/10.1631/FITEE.2300059" target="_blank" rel="noopener noreferrer" class="">Towards Robust Neural Networks via a Global and Monotonically Decreasing Robustness Training Strategy <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline">Zhen Liang, <strong>Taoran Wu</strong>, Wanwei Liu, Bai Xue, Wenjing Yang, Ji Wang, Zhengbin Pang</p>
+      <p class="details">Frontiers of Information Technology &amp; Electronic Engineering</p>
+    </div>
+  </article>
+      <article class="paper" data-type="journal">
+    <div class="venue"><span>FST</span><span lang="zh-CN" class="zh">期刊</span><span lang="en" class="en">Journal</span></div>
+    <div class="reference">
+      <h3><a href="https://www.qianzhankeji.cn/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=67" target="_blank" rel="noopener noreferrer" class=""><span lang="zh-CN" class="zh">鲁棒神经网络的训练方法研究进展与前景</span><span lang="en" class="en">Advances and Prospects of Training Methods for Robust Neural Networks</span> <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline"><span lang="zh-CN" class="zh">梁震, 刘万伟, <strong>吴陶然</strong>, 任德金, 薛白</span><span lang="en" class="en">Zhen Liang, Wanwei Liu, <strong>Taoran Wu</strong>, Dejin Ren, Bai Xue</span></p>
+      <p class="details"><span lang="zh-CN" class="zh">前瞻科技</span><span lang="en" class="en">Science and Technology Foresight</span></p>
+    </div>
+  </article></div>
+    </section>
+  </div>
+  <div id="empty" hidden><p><span lang="zh-CN" class="zh">没有找到匹配的论文。</span><span lang="en" class="en">No publications found.</span></p>
+    <button type="button" id="reset"><span lang="zh-CN" class="zh">清除筛选</span><span lang="en" class="en">Clear filters</span></button>
+  </div>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 Taoran Wu</span>
+    <a href="#top"><span lang="zh-CN" class="zh">返回顶部</span><span lang="en" class="en">Back to top</span><svg aria-hidden="true" class="icon icon-up" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
+  </footer>
+</body>
+</html>
