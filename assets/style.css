@@ -114,7 +114,18 @@ html[lang=en] .interests h3 {letter-spacing: -.012em}
     .interests h3 {align-self: center}
   }
 }
-.welcome {margin: 25px 0 0; font-size: 17.5px; color: var(--ink); line-height: 1.75; text-wrap: pretty}
+.welcome {
+  margin: 30px 0 0;
+  padding: 14px 18px;
+  border-left: 3px solid var(--blue);
+  background: var(--wash);
+  color: var(--ink);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+html[lang=en] .welcome {letter-spacing: -.012em}
 .news ul, .honors ul {list-style: none; padding: 0}
 .news li {display: grid; grid-template-columns: 105px 1fr; align-items: baseline; text-wrap: pretty}
 .news li+li {margin-top: 15px}
@@ -233,7 +244,7 @@ footer .icon {width: 16px}
   .interests > div+div:before {display: none}
   .diagram {grid-row: span 2; width: 62px; height: 46px; margin: 0}
   .interests p {margin-top: 5px; line-height: 1.76}
-  .welcome {font-size: 16px; margin-top: 22px}
+  .welcome {margin-top: 25px; padding: 12px 14px; font-size: 18px}
   .news li {grid-template-columns: 1fr; row-gap: 4px; font-size: 15.5px}
   .news time {font-size: 14px; color: var(--accent)}
   .news li+li {margin-top: 20px}

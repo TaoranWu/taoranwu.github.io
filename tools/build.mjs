@@ -47,8 +47,8 @@ const interests = [
    '通过障碍证书等形式化方法，验证动态系统的安全性并设计安全控制器。',
    'Using barrier certificates and other formal methods to verify safety and synthesize controllers.'],
   ['数据驱动的验证与控制', 'Data-Driven Verification & Control',
-   '在系统动力学存在不确定性时，利用观测数据验证安全性并设计控制器。',
-   'Verifying safety and designing controllers from data when system dynamics are uncertain.'],
+   '利用观测数据设计控制器，并为系统安全性验证提供 PAC 保证。',
+   'Using data to design controllers and verify system safety with PAC guarantees.'],
   ['可信机器学习与安全强化学习', 'Trustworthy AI & Safe RL',
    '研究机器学习模型的可靠性和智能体在不确定环境中的安全决策。',
    'Building learning systems that make safe, reliable decisions under uncertainty.']
@@ -96,13 +96,13 @@ const home = `
       <div class="photo"><img width="780" height="1098" src="assets/taoran-wu.webp" alt="Taoran Wu · 吴陶然" fetchpriority="high"></div>
     </div>
   </section>
-  <section class="block research">
+  <section id="research" class="block research">
     ${heading('研究兴趣','Research Interests')}
     <div class="interests">
       ${interests.map(([cn,en,zhText,enText],i)=>`<div>${diagrams[i]}<h3>${bi(cn,en)}</h3><p>${bi(zhText,enText)}</p></div>`).join('\n      ')}
     </div>
     <p class="welcome">${bi(
-      '我很期待与不同领域的朋友交流想法、探索各种形式的合作。欢迎随时<a href="mailto:wutr@ios.ac.cn">联系我</a>！',
+      '我很期待与不同领域的朋友交流想法、探索各种形式的合作。<a href="mailto:wutr@ios.ac.cn">欢迎随时联系我！</a>',
       'I’m always happy to exchange ideas and explore collaborations with people in any field. <a href="mailto:wutr@ios.ac.cn">Feel free to contact me!</a>'
     )}</p>
   </section>
@@ -207,7 +207,7 @@ function layout(isHome) {
       if (theme) root.dataset.manual = 'true';
     })();
   </script>
-  <link rel="stylesheet" href="assets/style.css?v=6">
+  <link rel="stylesheet" href="assets/style.css?v=7">
   <script src="assets/site.js?v=2" defer></script>
 </head>
 <body id="top">
