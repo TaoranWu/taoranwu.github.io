@@ -44,8 +44,8 @@ function paper(p, featured = false) {
 
 const interests = [
   ['形式化验证与控制', 'Formal Verification & Control',
-   '通过可达性分析等形式化方法，验证动态系统的安全性并设计安全控制器。',
-   'Using reachability analysis and other formal methods to verify safety and synthesize controllers.'],
+   '通过障碍证书等形式化方法，验证动态系统的安全性并设计安全控制器。',
+   'Using barrier certificates and other formal methods to verify safety and synthesize controllers.'],
   ['数据驱动的验证与控制', 'Data-Driven Verification & Control',
    '在系统动力学存在不确定性时，利用观测数据验证安全性并设计控制器。',
    'Verifying safety and designing controllers from data when system dynamics are uncertain.'],
@@ -207,7 +207,7 @@ function layout(isHome) {
       if (theme) root.dataset.manual = 'true';
     })();
   </script>
-  <link rel="stylesheet" href="assets/style.css?v=5">
+  <link rel="stylesheet" href="assets/style.css?v=6">
   <script src="assets/site.js?v=2" defer></script>
 </head>
 <body id="top">

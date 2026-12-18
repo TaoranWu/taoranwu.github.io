@@ -81,7 +81,8 @@ html[lang=en] h1 {font-weight: 500; letter-spacing: -.039em}
 html[lang=en] .other-name {font-size: .52em; font-weight: 500; letter-spacing: .055em}
 .intro {font-size: 16.5px; letter-spacing: .02em; line-height: 1.9; max-width: 578px; margin-top: 16px; text-wrap: pretty}
 .intro+.intro {margin-top: 10px}
-.intro a, .welcome a {font-weight: 600}
+.intro a {font-weight: 600}
+.welcome a {font-weight: 700}
 .pronunciation, .intro a, .welcome a, .news strong {white-space: nowrap}
 html[lang=en] .intro {letter-spacing: .002em; line-height: 1.7}
 .links {margin-top: 22px; gap: 28px; flex-wrap: wrap}
@@ -113,7 +114,7 @@ html[lang=en] .interests h3 {letter-spacing: -.012em}
     .interests h3 {align-self: center}
   }
 }
-.welcome {margin: 25px 0 0; line-height: 1.75; text-wrap: pretty}
+.welcome {margin: 25px 0 0; font-size: 17.5px; color: var(--ink); line-height: 1.75; text-wrap: pretty}
 .news ul, .honors ul {list-style: none; padding: 0}
 .news li {display: grid; grid-template-columns: 105px 1fr; align-items: baseline; text-wrap: pretty}
 .news li+li {margin-top: 15px}
@@ -232,7 +233,7 @@ footer .icon {width: 16px}
   .interests > div+div:before {display: none}
   .diagram {grid-row: span 2; width: 62px; height: 46px; margin: 0}
   .interests p {margin-top: 5px; line-height: 1.76}
-  .welcome {font-size: 15px; margin-top: 22px}
+  .welcome {font-size: 16px; margin-top: 22px}
   .news li {grid-template-columns: 1fr; row-gap: 4px; font-size: 15.5px}
   .news time {font-size: 14px; color: var(--accent)}
   .news li+li {margin-top: 20px}
