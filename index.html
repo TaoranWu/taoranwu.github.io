@@ -1,16 +1,16 @@
 <!doctype html>
-<html lang="zh-CN" data-page="home">
+<html lang="en" data-page="home">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>吴陶然 · Taoran Wu</title>
+  <title>Taoran Wu · 吴陶然</title>
   <meta name="description" content="吴陶然，博士研究生，中国科学院软件研究所。Taoran Wu, Institute of Software, Chinese Academy of Sciences. Formal verification, safe control and reinforcement learning.">
-  <meta property="og:title" content="吴陶然 · Taoran Wu">
+  <meta property="og:title" content="Taoran Wu · 吴陶然">
   <meta property="og:url" content="https://taoranwu.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://taoranwu.github.io/assets/taoran-wu.webp">
   <link rel="canonical" href="https://taoranwu.github.io/">
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/mark.svg?v=2" type="image/svg+xml">
   <script>
     (() => {
       const root = document.documentElement;
@@ -22,22 +22,21 @@
       } catch {}
       if (['en','zh-CN'].includes(query.get('lang'))) lang = query.get('lang');
       if (['light','dark'].includes(query.get('theme'))) theme = query.get('theme');
-      if (lang === 'en') root.lang = lang;
+      if (lang === 'zh-CN') root.lang = lang;
       root.dataset.theme = theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
       if (theme) root.dataset.manual = 'true';
     })();
   </script>
-  <link rel="stylesheet" href="assets/style.css">
-  <script src="assets/site.js" defer></script>
+  <link rel="stylesheet" href="assets/style.css?v=2">
+  <script src="assets/site.js?v=2" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main"><span lang="zh-CN" class="zh">跳至正文</span><span lang="en" class="en">Skip to content</span></a>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="index.html" aria-label="Taoran Wu"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 46" fill="none" aria-hidden="true">
-  <g stroke="currentColor" stroke-width="1.85">
-    <ellipse cx="25" cy="23" rx="22" ry="9.5" transform="rotate(-68 25 23)"/><ellipse cx="25" cy="23" rx="22" ry="9.5" transform="rotate(-47 25 23)"/><ellipse cx="25" cy="23" rx="22" ry="9.5" transform="rotate(-26 25 23)"/><ellipse cx="25" cy="23" rx="22" ry="9.5" transform="rotate(-5 25 23)"/><ellipse cx="25" cy="23" rx="22" ry="9.5" transform="rotate(16 25 23)"/>
-  </g>
+      <a class="brand" href="index.html" aria-label="Taoran Wu"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 48" fill="none" aria-hidden="true">
+  <path fill="currentColor" d="M6 5H43L40 15H38C39 9 37 8 32 8H27L17 38Q16 41 23 41L22 43H2L3 41Q9 41 10 38L20 8H15Q7 8 4 15H2Z"/>
+  <path fill="currentColor" d="M25 17H38L37 19Q33 19 33 21L34 35L44 17H47L49 35L57 21Q59 18 53 18L54 16H64L63 18Q61 18 59 22L47 43H44L42 25L32 43H29L27 22Q27 19 24 19Z"/>
 </svg><span>Taoran Wu</span></a>
       <nav>
         <a href="index.html" aria-current="page"><span lang="zh-CN" class="zh">首页</span><span lang="en" class="en">Home</span></a>
@@ -53,119 +52,88 @@
   <section class="hero">
     <div class="identity">
       <h1><span lang="zh-CN" class="zh">吴陶然 <span class="other-name" lang="en">Taoran Wu</span></span><span lang="en" class="en">Taoran Wu <span class="other-name" lang="zh-CN">吴陶然</span></span></h1>
-      <p class="affiliation"><span lang="zh-CN" class="zh">博士研究生 <i></i> 中国科学院软件研究所</span><span lang="en" class="en">PhD Student <i></i> Institute of Software, Chinese Academy of Sciences</span></p>
-      <p class="intro"><span lang="zh-CN" class="zh">我研究智能控制系统的<strong>形式化验证与安全控制</strong>。在系统模型未知、观测数据有限的情况下，我结合控制理论、统计学习和强化学习，估计系统保持安全的概率，并设计满足安全约束的控制策略。</span><span lang="en" class="en">I work on <strong>formal verification and safe control</strong> of intelligent systems. I combine control theory, statistical learning and reinforcement learning to verify safety and design controllers from limited data when the system dynamics are unknown.</span></p>
+      <p class="intro"><span lang="zh-CN" class="zh">你好，我是吴陶然，来自美丽而悠闲的云南大理。</span><span lang="en" class="en">Hi, I’m Taoran Wu (pronounced roughly <span class="pronunciation">“taow-rahn woo”</span>). I’m from Dali, a beautiful, laid-back city in Yunnan, China.</span></p>
+      <p class="intro"><span lang="zh-CN" class="zh">我于 2022 年在北京航空航天大学获得计算机科学与技术专业学士学位，同年进入中国科学院软件研究所攻读软件工程博士学位，师从<a href="https://lcs.ios.ac.cn/~xuebai/" target="_blank" rel="noopener noreferrer" class="">薛白教授</a>。</span><span lang="en" class="en">I earned my bachelor’s degree in Computer Science and Technology at Beihang University in 2022. I’m now pursuing a PhD in Software Engineering at the Institute of Software, Chinese Academy of Sciences, advised by <a href="https://lcs.ios.ac.cn/~xuebai/" target="_blank" rel="noopener noreferrer" class="">Prof. Bai Xue</a>.</span></p>
+      <p class="intro"><span lang="zh-CN" class="zh">我的研究结合形式化方法、控制理论与机器学习，关注自主系统的安全性。</span><span lang="en" class="en">My research combines formal methods, control theory and machine learning to make autonomous systems safer.</span></p>
       <div class="links">
         <a href="mailto:wutr@ios.ac.cn"><svg aria-hidden="true" class="icon icon-mail" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>wutr@ios.ac.cn</a>
         <a href="https://scholar.google.com/citations?user=IxOQoFMAAAAJ" target="_blank" rel="noopener noreferrer" class="scholar"><svg aria-hidden="true" class="icon icon-scholar" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m1 9 11-5L23 9l-11 5z" fill="currentColor"/><path d="M5.5 12.8v4q6.5 4.5 13 0v-4M22.5 10v6.5"/></svg>Google Scholar</a>
-        <a href="https://github.com/TaoranWu" target="_blank" rel="noopener noreferrer" class=""><svg aria-hidden="true" class="icon icon-github" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .85a11.4 11.4 0 0 0-3.6 22.22c.57.1.78-.24.78-.55v-2.14c-3.18.7-3.85-1.36-3.85-1.36-.52-1.32-1.26-1.67-1.26-1.67-1.04-.71.08-.7.08-.7 1.15.09 1.76 1.19 1.76 1.19 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.25.73-1.54-2.54-.29-5.21-1.27-5.21-5.64 0-1.25.45-2.27 1.18-3.07-.12-.3-.51-1.46.12-3.04 0 0 .96-.31 3.14 1.17a10.85 10.85 0 0 1 5.72 0c2.18-1.48 3.14-1.17 3.14-1.17.63 1.58.24 2.74.12 3.04a4.4 4.4 0 0 1 1.18 3.07c0 4.38-2.68 5.34-5.22 5.63.41.36.77 1.06.77 2.13v3.15c0 .31.21.66.79.55A11.4 11.4 0 0 0 12 .85Z"/></svg>GitHub</a>
       </div>
     </div>
-    <div class="portrait"><svg class="field" viewBox="-255 -198 510 396" fill="none" aria-hidden="true">
+    <div class="portrait"><svg class="field" viewBox="-245 -202 490 404" fill="none" aria-hidden="true">
   <defs>
-    <pattern id="dots" x="-2" y="-2" width="13" height="13" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r=".86" fill="currentColor"/>
+    <pattern id="dots" x="-2" y="-2" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="currentColor"/>
     </pattern>
-    <radialGradient id="veil"><stop stop-color="white"/><stop offset=".6" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
-    <mask id="fade"><ellipse rx="254" ry="194" fill="url(#veil)"/></mask>
+    <radialGradient id="veil"><stop stop-color="white"/><stop offset=".66" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+    <mask id="fade"><ellipse rx="245" ry="202" fill="url(#veil)"/></mask>
   </defs>
-  <g mask="url(#fade)" opacity=".36"><rect x="-252" y="-192" width="504" height="384" fill="url(#dots)"/></g>
-  <g stroke="currentColor" stroke-width=".95">
-    <path transform="rotate(-33) scale(1.05 0.95)" opacity="0.59" d="M-196 0 C-196 -144 -158 -165 0 -135
-          C84 -100 196 -69 196 0
-          C196 58 142 159 0 135
-          C-79 133 -196 174 -196 0Z"/>
-    <path transform="rotate(-30.81) scale(1.05 0.96)" opacity="0.58" d="M-196 0 C-196 -138.57142857142856 -151.52380952380952 -163.66666666666666 0 -135
-          C84 -101.9047619047619 196 -75.0952380952381 196 0
-          C196 62.285714285714285 135.14285714285714 159 0 135
-          C-79 130.8095238095238 -196 170.0952380952381 -196 0Z"/>
-    <path transform="rotate(-28.62) scale(1.04 0.96)" opacity="0.56" d="M-196 0 C-196 -133.14285714285714 -145.04761904761904 -162.33333333333334 0 -135
-          C84 -103.80952380952381 196 -81.19047619047619 196 0
-          C196 66.57142857142857 128.28571428571428 159 0 135
-          C-79 128.61904761904762 -196 166.1904761904762 -196 0Z"/>
-    <path transform="rotate(-26.43) scale(1.03 0.97)" opacity="0.52" d="M-196 0 C-196 -127.71428571428572 -138.57142857142856 -161 0 -135
-          C84 -105.71428571428571 196 -87.28571428571428 196 0
-          C196 70.85714285714286 121.42857142857143 159 0 135
-          C-79 126.42857142857143 -196 162.28571428571428 -196 0Z"/>
-    <path transform="rotate(-24.24) scale(1.02 0.97)" opacity="0.48" d="M-196 0 C-196 -122.28571428571428 -132.0952380952381 -159.66666666666666 0 -135
-          C84 -107.61904761904762 196 -93.38095238095238 196 0
-          C196 75.14285714285714 114.57142857142857 159 0 135
-          C-79 124.23809523809524 -196 158.38095238095238 -196 0Z"/>
-    <path transform="rotate(-22.05) scale(1.01 0.98)" opacity="0.43" d="M-196 0 C-196 -116.85714285714286 -125.61904761904762 -158.33333333333334 0 -135
-          C84 -109.52380952380952 196 -99.47619047619048 196 0
-          C196 79.42857142857143 107.71428571428572 159 0 135
-          C-79 122.04761904761905 -196 154.47619047619048 -196 0Z"/>
-    <path transform="rotate(-19.86) scale(1.01 0.99)" opacity="0.38" d="M-196 0 C-196 -111.42857142857143 -119.14285714285714 -157 0 -135
-          C84 -111.42857142857143 196 -105.57142857142857 196 0
-          C196 83.71428571428571 100.85714285714286 159 0 135
-          C-79 119.85714285714286 -196 150.57142857142858 -196 0Z"/>
-    <path transform="rotate(-17.67) scale(1 0.99)" opacity="0.33" d="M-196 0 C-196 -106 -112.66666666666667 -155.66666666666666 0 -135
-          C84 -113.33333333333333 196 -111.66666666666666 196 0
-          C196 88 94 159 0 135
-          C-79 117.66666666666667 -196 146.66666666666666 -196 0Z"/>
-    <path transform="rotate(-15.48) scale(0.99 1)" opacity="0.29" d="M-196 0 C-196 -100.57142857142857 -106.19047619047619 -154.33333333333334 0 -135
-          C84 -115.23809523809524 196 -117.76190476190476 196 0
-          C196 92.28571428571428 87.14285714285714 159 0 135
-          C-79 115.47619047619048 -196 142.76190476190476 -196 0Z"/>
-    <path transform="rotate(-13.29) scale(0.98 1.01)" opacity="0.26" d="M-196 0 C-196 -95.14285714285714 -99.71428571428572 -153 0 -135
-          C84 -117.14285714285714 196 -123.85714285714286 196 0
-          C196 96.57142857142857 80.28571428571429 159 0 135
-          C-79 113.28571428571429 -196 138.85714285714286 -196 0Z"/>
-    <path transform="rotate(-11.1) scale(0.97 1.01)" opacity="0.24" d="M-196 0 C-196 -89.71428571428572 -93.23809523809524 -151.66666666666666 0 -135
-          C84 -119.04761904761905 196 -129.95238095238096 196 0
-          C196 100.85714285714286 73.42857142857143 159 0 135
-          C-79 111.0952380952381 -196 134.95238095238096 -196 0Z"/>
-    <path transform="rotate(-8.9) scale(0.97 1.02)" opacity="0.24" d="M-196 0 C-196 -84.28571428571428 -86.76190476190476 -150.33333333333334 0 -135
-          C84 -120.95238095238095 196 -136.04761904761904 196 0
-          C196 105.14285714285714 66.57142857142857 159 0 135
-          C-79 108.9047619047619 -196 131.04761904761904 -196 0Z"/>
-    <path transform="rotate(-6.71) scale(0.96 1.02)" opacity="0.26" d="M-196 0 C-196 -78.85714285714286 -80.28571428571429 -149 0 -135
-          C84 -122.85714285714286 196 -142.14285714285714 196 0
-          C196 109.42857142857143 59.71428571428572 159 0 135
-          C-79 106.71428571428572 -196 127.14285714285714 -196 0Z"/>
-    <path transform="rotate(-4.52) scale(0.95 1.03)" opacity="0.29" d="M-196 0 C-196 -73.42857142857143 -73.80952380952381 -147.66666666666666 0 -135
-          C84 -124.76190476190476 196 -148.23809523809524 196 0
-          C196 113.71428571428572 52.857142857142854 159 0 135
-          C-79 104.52380952380952 -196 123.23809523809524 -196 0Z"/>
-    <path transform="rotate(-2.33) scale(0.94 1.04)" opacity="0.33" d="M-196 0 C-196 -68 -67.33333333333334 -146.33333333333334 0 -135
-          C84 -126.66666666666667 196 -154.33333333333331 196 0
-          C196 118 46.00000000000001 159 0 135
-          C-79 102.33333333333333 -196 119.33333333333334 -196 0Z"/>
-    <path transform="rotate(-0.14) scale(0.93 1.04)" opacity="0.38" d="M-196 0 C-196 -62.57142857142857 -60.857142857142854 -145 0 -135
-          C84 -128.57142857142858 196 -160.42857142857144 196 0
-          C196 122.28571428571429 39.14285714285714 159 0 135
-          C-79 100.14285714285714 -196 115.42857142857143 -196 0Z"/>
-    <path transform="rotate(2.05) scale(0.93 1.05)" opacity="0.43" d="M-196 0 C-196 -57.142857142857146 -54.38095238095239 -143.66666666666666 0 -135
-          C84 -130.47619047619048 196 -166.52380952380952 196 0
-          C196 126.57142857142857 32.28571428571429 159 0 135
-          C-79 97.95238095238095 -196 111.52380952380952 -196 0Z"/>
-    <path transform="rotate(4.24) scale(0.92 1.06)" opacity="0.48" d="M-196 0 C-196 -51.714285714285715 -47.904761904761905 -142.33333333333334 0 -135
-          C84 -132.38095238095238 196 -172.61904761904762 196 0
-          C196 130.85714285714286 25.42857142857143 159 0 135
-          C-79 95.76190476190476 -196 107.61904761904762 -196 0Z"/>
-    <path transform="rotate(6.43) scale(0.91 1.06)" opacity="0.52" d="M-196 0 C-196 -46.28571428571429 -41.42857142857144 -141 0 -135
-          C84 -134.28571428571428 196 -178.71428571428572 196 0
-          C196 135.14285714285714 18.571428571428577 159 0 135
-          C-79 93.57142857142857 -196 103.71428571428572 -196 0Z"/>
-    <path transform="rotate(8.62) scale(0.9 1.07)" opacity="0.56" d="M-196 0 C-196 -40.857142857142854 -34.95238095238095 -139.66666666666666 0 -135
-          C84 -136.1904761904762 196 -184.8095238095238 196 0
-          C196 139.42857142857144 11.714285714285715 159 0 135
-          C-79 91.38095238095238 -196 99.80952380952381 -196 0Z"/>
-    <path transform="rotate(10.81) scale(0.89 1.07)" opacity="0.58" d="M-196 0 C-196 -35.42857142857144 -28.47619047619048 -138.33333333333334 0 -135
-          C84 -138.0952380952381 196 -190.9047619047619 196 0
-          C196 143.71428571428572 4.857142857142861 159 0 135
-          C-79 89.19047619047619 -196 95.90476190476191 -196 0Z"/>
-    <path transform="rotate(13) scale(0.88 1.08)" opacity="0.59" d="M-196 0 C-196 -30 -22 -137 0 -135
-          C84 -140 196 -197 196 0
-          C196 148 -2 159 0 135
-          C-79 87 -196 92 -196 0Z"/>
+  <rect x="-245" y="-202" width="490" height="404" fill="url(#dots)" mask="url(#fade)" opacity=".32"/>
+  <g transform="rotate(-16) scale(1 .79)">
+    <g fill="currentColor" stroke="currentColor">
+      <circle cx="-154.81" cy="85.81" r="11" stroke-width="1.8" stroke-opacity="0.97" fill-opacity="0.14"/>
+      <circle cx="-163.47" cy="67.86" r="11.68" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="-170.07" cy="49.06" r="12.35" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="-174.5" cy="29.63" r="13.03" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="-176.73" cy="9.82" r="13.7" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="-176.71" cy="-10.1" r="14.38" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="-174.46" cy="-29.91" r="15.06" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="-169.99" cy="-49.33" r="15.73" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="-163.37" cy="-68.12" r="16.41" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="-154.67" cy="-86.06" r="17.08" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="-144.02" cy="-102.9" r="17.76" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="-131.54" cy="-118.44" r="18.44" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="-117.39" cy="-132.47" r="19.11" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="-101.75" cy="-144.83" r="19.79" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="-84.83" cy="-155.35" r="20.46" stroke-width="1.8" stroke-opacity="0.97" fill-opacity="0.14"/>
+      <circle cx="-66.83" cy="-163.9" r="21.14" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="-47.98" cy="-170.37" r="21.81" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="-28.52" cy="-174.69" r="22.49" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="-8.7" cy="-176.79" r="23.17" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="11.23" cy="-176.64" r="23.84" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="31.01" cy="-174.26" r="24.52" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="50.41" cy="-169.67" r="25.19" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="69.16" cy="-162.93" r="25.87" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="87.04" cy="-154.12" r="26.55" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="103.81" cy="-143.36" r="27.22" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="119.27" cy="-130.78" r="27.9" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="133.21" cy="-116.55" r="28.57" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="145.47" cy="-100.83" r="29.25" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="155.88" cy="-83.84" r="29.93" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="164.32" cy="-65.78" r="30.6" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="170.67" cy="-46.9" r="31.28" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="174.86" cy="-27.41" r="31.95" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="176.84" cy="-7.58" r="32.63" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="176.57" cy="12.35" r="33.31" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="174.06" cy="32.12" r="33.98" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="169.35" cy="51.48" r="34.66" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="162.49" cy="70.19" r="35.33" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="153.57" cy="88.01" r="36.01" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="142.7" cy="104.72" r="36.68" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="130.02" cy="120.1" r="37.36" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="115.7" cy="133.95" r="38.04" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="99.91" cy="146.11" r="38.71" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="82.85" cy="156.41" r="39.39" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="64.74" cy="164.74" r="40.06" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
+      <circle cx="45.81" cy="170.97" r="40.74" stroke-width="1.8" stroke-opacity="0.97" fill-opacity="0.14"/>
+    </g>
+    <g stroke="currentColor" stroke-width="1.3">
+      <path d="M-145.19 80.48L-148.76 72.98L-151.95 65.33L-154.76 57.53L-157.15 49.63L-159.15 41.63L-160.74 33.55L-161.92 25.41L-162.68 17.25L-163.05 9.06L-163 0.89L-162.53 -7.25L-161.68 -15.35L-160.4 -23.38L-158.73 -31.32L-156.67 -39.15L-154.23 -46.85L-151.41 -54.41L-148.22 -61.8L-144.67 -69.02L-140.77 -76.03L-136.53 -82.82L-131.97 -89.38L-127.09 -95.7L-121.91 -101.74L-116.44 -107.51L-110.71 -112.99L-104.72 -118.17L-98.48 -123.03L-92.03 -127.56L-85.36 -131.76L-78.51 -135.6L-71.49 -139.09L-64.31 -142.23L-57.01 -144.98L-49.58 -147.37L-42.07 -149.38L-34.47 -150.99L-26.81 -152.24L-19.12 -153.09L-11.41 -153.55L-3.71 -153.64L3.98 -153.33L11.62 -152.64L19.21 -151.57L26.71 -150.12L34.12 -148.3L41.43 -146.12L48.59 -143.58L55.61 -140.69L62.46 -137.46L69.12 -133.89L75.58 -130.01L81.83 -125.81L87.85 -121.31L93.62 -116.54L99.13 -111.47L104.38 -106.16L109.34 -100.6L114.01 -94.81L118.37 -88.8L122.42 -82.6L126.13 -76.22L129.52 -69.66L132.57 -62.96L135.28 -56.14L137.64 -49.19L139.65 -42.15L141.29 -35.04L142.57 -27.87L143.49 -20.66L144.05 -13.42L144.24 -6.18L144.07 1.04L143.53 8.24L142.64 15.38L141.4 22.45L139.8 29.43L137.87 36.32L135.59 43.08L132.99 49.71L130.06 56.18L126.81 62.49L123.26 68.61L119.42 74.54L115.3 80.24L110.88 85.73L106.23 90.97L101.33 95.97L96.19 100.7L90.83 105.16L85.27 109.34L79.52 113.23L73.59 116.81L67.51 120.08L61.28 123.05L54.93 125.68L48.46 127.99L41.9 129.97L35.27 131.62" opacity=".42"/>
+      <path d="M-164.43 91.14L-169.06 82.94L-173.27 74.49L-177.06 65.83L-180.41 56.97L-183.33 47.95L-185.8 38.77L-187.8 29.47L-189.34 20.07L-190.41 10.58L-191 1.05L-191.11 -8.53L-190.74 -18.11L-189.9 -27.68L-188.57 -37.2L-186.77 -46.67L-184.49 -56.05L-181.73 -65.31L-178.52 -74.44L-174.83 -83.4L-170.71 -92.19L-166.13 -100.78L-161.13 -109.14L-155.71 -117.24L-149.87 -125.08L-143.64 -132.63L-137.03 -139.87L-130.06 -146.77L-122.74 -153.33L-115.09 -159.52L-107.12 -165.34L-98.87 -170.76L-90.33 -175.75L-81.55 -180.33L-72.53 -184.46L-63.3 -188.15L-53.89 -191.36L-44.31 -194.13L-34.59 -196.4L-24.76 -198.17L-14.83 -199.47L-4.83 -200.26L5.2 -200.55L15.26 -200.34L25.29 -199.63L35.31 -198.4L45.26 -196.68L55.13 -194.46L64.89 -191.74L74.51 -188.53L83.98 -184.84L93.26 -180.67L102.34 -176.03L111.19 -170.95L119.77 -165.41L128.1 -159.44L136.11 -153.05L143.8 -146.26L151.18 -139.08L158.17 -131.53L164.79 -123.64L171.02 -115.4L176.85 -106.86L182.24 -98.02L187.19 -88.9L191.68 -79.54L195.7 -69.95L199.25 -60.15L202.31 -50.18L204.85 -40.05L206.89 -29.78L208.43 -19.42L209.44 -8.98L209.93 1.52L209.89 12.04L209.32 22.56L208.22 33.05L206.6 43.49L204.45 53.86L201.79 64.12L198.61 74.23L194.92 84.2L190.73 93.99L186.06 103.55L180.88 112.9L175.26 121.98L169.18 130.79L162.65 139.29L155.69 147.45L148.33 155.28L140.57 162.74L132.43 169.8L123.94 176.47L115.11 182.71L105.97 188.5L96.54 193.83L86.83 198.7L76.88 203.07L66.72 206.95L56.35 210.32" opacity=".42"/>
+    </g>
+    <path d="M-154.81 85.81L-158.91 77.96L-162.61 69.91L-165.91 61.68L-168.78 53.3L-171.24 44.79L-173.27 36.16L-174.86 27.44L-176.01 18.66L-176.73 9.82L-177 0.97L-176.82 -7.89L-176.21 -16.73L-175.15 -25.53L-173.65 -34.26L-171.72 -42.91L-169.36 -51.45L-166.57 -59.86L-163.37 -68.12L-159.75 -76.21L-155.74 -84.11L-151.33 -91.8L-146.55 -99.26L-141.4 -106.47L-135.89 -113.41L-130.04 -120.07L-123.87 -126.43L-117.39 -132.47L-110.61 -138.18L-103.56 -143.54L-96.24 -148.55L-88.69 -153.18L-80.91 -157.42L-72.93 -161.28L-64.77 -164.72L-56.44 -167.76L-47.98 -170.37L-39.39 -172.56L-30.7 -174.32L-21.94 -175.63L-13.12 -176.51L-4.27 -176.95L4.59 -176.94L13.44 -176.49L22.25 -175.6L31.01 -174.26L39.69 -172.49L48.28 -170.29L56.74 -167.66L65.06 -164.61L73.22 -161.15L81.19 -157.28L88.96 -153.02L96.51 -148.38L103.81 -143.36L110.86 -137.99L117.62 -132.26L124.09 -126.21L130.26 -119.84L136.09 -113.17L141.58 -106.22L146.72 -99L151.49 -91.54L155.88 -83.84L159.88 -75.93L163.48 -67.84L166.67 -59.57L169.45 -51.15L171.8 -42.61L173.71 -33.96L175.19 -25.22L176.24 -16.42L176.84 -7.58L177 1.28L176.71 10.14L175.98 18.97L174.81 27.75L173.2 36.46L171.16 45.09L168.69 53.6L165.8 61.97L162.49 70.19L158.77 78.24L154.66 86.08L150.15 93.72L145.28 101.11L140.03 108.26L134.44 115.13L128.51 121.71L122.26 127.99L115.7 133.95L108.85 139.57L101.73 144.85L94.35 149.76L86.74 154.29L78.91 158.44L70.88 162.19L62.67 165.53L54.31 168.46L45.81 170.97" stroke="var(--accent)" stroke-width="1.65" stroke-linecap="round" stroke-dasharray="4 5"/>
+    <g fill="var(--accent)">
+      <path d="M-5 -6L7 0 -5 6 -2 0Z" transform="translate(-175.86 -20.04) rotate(276.5)"/><path d="M-5 -6L7 0 -5 6 -2 0Z" transform="translate(18.38 -176.04) rotate(365.96)"/><path d="M-5 -6L7 0 -5 6 -2 0Z" transform="translate(176.45 -13.95) rotate(445.48)"/><path d="M-5 -6L7 0 -5 6 -2 0Z" transform="translate(121.61 128.6) rotate(496.6)"/>
+      <circle cx="-154.81" cy="85.81" r="4.5"/><circle cx="-84.83" cy="-155.35" r="4.5"/><circle cx="45.81" cy="170.97" r="4.5"/>
+    </g>
   </g>
-  <g fill="currentColor">
-    <circle cx="-174" cy="112" r="4.5"/><circle cx="161" cy="-104" r="4"/>
-    <circle cx="-144" cy="-95" r="3" class="ochre"/><circle cx="174" cy="21" r="3.5" class="ochre"/>
+  <g class="math" fill="var(--accent)" text-anchor="middle">
+    <text x="-150" y="143">X₀</text>
+    <text x="-166" y="-116">R(t₁)</text>
+    <text x="114" y="175">R(t₂)</text>
   </g>
 </svg>
-      <div class="photo"><img width="780" height="1098" src="assets/taoran-wu.webp" alt="吴陶然 · Taoran Wu" fetchpriority="high"></div>
+      <div class="photo"><img width="780" height="1098" src="assets/taoran-wu.webp" alt="Taoran Wu · 吴陶然" fetchpriority="high"></div>
     </div>
   </section>
   <section class="block research">
@@ -174,46 +142,40 @@
       <div><svg aria-hidden="true" class="diagram" viewBox="0 0 90 64" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 39 Q32 7 68 17M10 53Q47 54 77 30" opacity=".45"/>
   <ellipse cx="11" cy="46" rx="5" ry="8" transform="rotate(-32 11 46)" stroke-opacity="0.4" fill="var(--wash)" fill-opacity=".45"/><ellipse cx="21" cy="40.35" rx="6.25" ry="9.35" transform="rotate(-30 21 40.35)" stroke-opacity="0.49" fill="var(--wash)" fill-opacity=".45"/><ellipse cx="31" cy="35.4" rx="7.5" ry="10.7" transform="rotate(-28 31 35.4)" stroke-opacity="0.5800000000000001" fill="var(--wash)" fill-opacity=".45"/><ellipse cx="41" cy="31.15" rx="8.75" ry="12.05" transform="rotate(-26 41 31.15)" stroke-opacity="0.67" fill="var(--wash)" fill-opacity=".45"/><ellipse cx="51" cy="27.6" rx="10" ry="13.4" transform="rotate(-24 51 27.6)" stroke-opacity="0.76" fill="var(--wash)" fill-opacity=".45"/><ellipse cx="61" cy="24.75" rx="11.25" ry="14.75" transform="rotate(-22 61 24.75)" stroke-opacity="0.85" fill="var(--wash)" fill-opacity=".45"/><ellipse cx="71" cy="22.6" rx="12.5" ry="16.1" transform="rotate(-20 71 22.6)" stroke-opacity="0.9400000000000001" fill="var(--wash)" fill-opacity=".45"/>
   <path d="M11 46Q34 19 71 23" stroke-width="1.9" stroke-dasharray="3.5 3"/>
-  <circle cx="11" cy="46" r="3" fill="currentColor"/><circle cx="71" cy="23" r="3.7" class="ochre" stroke="none"/></svg><h3><span lang="zh-CN" class="zh">可达性分析与安全控制</span><span lang="en" class="en">Reachability & Safe Control</span></h3><p><span lang="zh-CN" class="zh">分析非线性系统能够到达哪些状态，设计让系统避开危险、到达目标的控制器。</span><span lang="en" class="en">I study which states a nonlinear system can reach and design controllers that steer it to a goal while avoiding unsafe states.</span></p></div>
+  <circle cx="11" cy="46" r="3" fill="currentColor"/><circle cx="71" cy="23" r="3.7" class="point" stroke="none"/></svg><h3><span lang="zh-CN" class="zh">安全控制与可达性分析</span><span lang="en" class="en">Safe Control & Reachability</span></h3><p><span lang="zh-CN" class="zh">研究动态系统的演化规律，以及如何在满足安全约束的同时实现控制目标。</span><span lang="en" class="en">Designing safe controllers and studying which states a system can reach.</span></p></div>
       <div><svg aria-hidden="true" class="diagram" viewBox="0 0 90 64" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 52H86" stroke-opacity=".63"/>
   <path d="M6 51C31 51 28 11 46 11S61 51 85 51" fill="var(--wash)" stroke-width="1.8"/>
   <path d="M28 50V44.36" opacity=".35"/><path d="M32 50V37.64" opacity=".35"/><path d="M36 50V28.42" opacity=".35"/><path d="M40 50V18.96" opacity=".35"/><path d="M44 50V12.84" opacity=".35"/><path d="M48 50V12.84" opacity=".35"/><path d="M52 50V18.96" opacity=".35"/><path d="M56 50V28.42" opacity=".35"/><path d="M60 50V37.64" opacity=".35"/><path d="M64 50V44.36" opacity=".35"/>
   <path d="M27 52V23M65 52V23" stroke-dasharray="2 3"/>
-  <circle cx="46" cy="11" r="3.3" class="ochre" stroke="none"/><path d="M27 56H65m-38-2v5m38-5v5"/></svg><h3><span lang="zh-CN" class="zh">数据驱动的安全验证</span><span lang="en" class="en">Data-Driven Verification</span></h3><p><span lang="zh-CN" class="zh">在模型或扰动分布未知时，用有限样本为系统安全性提供 PAC 概率保证。</span><span lang="en" class="en">I derive PAC safety guarantees from finite samples when the dynamics or disturbance distribution is unknown.</span></p></div>
-      <div><svg aria-hidden="true" class="diagram" viewBox="0 0 90 64" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18L44 9" opacity=".45"/><path d="M11 18L44 24" opacity=".45"/><path d="M11 18L44 40" opacity=".45"/><path d="M11 18L44 55" opacity=".45"/><path d="M11 32L44 9" opacity=".45"/><path d="M11 32L44 24" opacity=".45"/><path d="M11 32L44 40" opacity=".45"/><path d="M11 32L44 55" opacity=".45"/><path d="M11 46L44 9" opacity=".45"/><path d="M11 46L44 24" opacity=".45"/><path d="M11 46L44 40" opacity=".45"/><path d="M11 46L44 55" opacity=".45"/><path d="M44 9L77 21" opacity=".45"/><path d="M44 9L77 43" opacity=".45"/><path d="M44 24L77 21" opacity=".45"/><path d="M44 24L77 43" opacity=".45"/><path d="M44 40L77 21" opacity=".45"/><path d="M44 40L77 43" opacity=".45"/><path d="M44 55L77 21" opacity=".45"/><path d="M44 55L77 43" opacity=".45"/><path d="M11 32L44 24 77 43" stroke-width="2.3"/><circle cx="11" cy="18" r="4.1" fill="var(--bg)" stroke="currentColor"/><circle cx="11" cy="32" r="4.1" fill="currentColor" stroke="currentColor"/><circle cx="11" cy="46" r="4.1" fill="var(--bg)" stroke="currentColor"/><circle cx="44" cy="9" r="4.1" fill="var(--bg)" stroke="currentColor"/><circle cx="44" cy="24" r="4.1" fill="var(--gold)" stroke="var(--gold)"/><circle cx="44" cy="40" r="4.1" fill="var(--bg)" stroke="currentColor"/><circle cx="44" cy="55" r="4.1" fill="var(--bg)" stroke="currentColor"/><circle cx="77" cy="21" r="4.1" fill="var(--bg)" stroke="currentColor"/><circle cx="77" cy="43" r="4.1" fill="currentColor" stroke="currentColor"/></svg><h3><span lang="zh-CN" class="zh">可信机器学习与安全强化学习</span><span lang="en" class="en">Trustworthy AI & Safe RL</span></h3><p><span lang="zh-CN" class="zh">研究如何让智能体在安全约束下学习策略，以及如何验证和修复神经网络。</span><span lang="en" class="en">I study how agents can learn under safety constraints and how to verify and repair neural networks.</span></p></div>
+  <circle cx="46" cy="11" r="3.3" class="point" stroke="none"/><path d="M27 56H65m-38-2v5m38-5v5"/></svg><h3><span lang="zh-CN" class="zh">数据驱动的安全验证</span><span lang="en" class="en">Data-Driven Verification</span></h3><p><span lang="zh-CN" class="zh">从观测数据中推断系统的安全性，并量化其中的不确定性。</span><span lang="en" class="en">Using data to assess the safety of systems we cannot fully model.</span></p></div>
+      <div><svg aria-hidden="true" class="diagram" viewBox="0 0 90 64" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18L44 9" opacity=".45"/><path d="M11 18L44 24" opacity=".45"/><path d="M11 18L44 40" opacity=".45"/><path d="M11 18L44 55" opacity=".45"/><path d="M11 32L44 9" opacity=".45"/><path d="M11 32L44 24" opacity=".45"/><path d="M11 32L44 40" opacity=".45"/><path d="M11 32L44 55" opacity=".45"/><path d="M11 46L44 9" opacity=".45"/><path d="M11 46L44 24" opacity=".45"/><path d="M11 46L44 40" opacity=".45"/><path d="M11 46L44 55" opacity=".45"/><path d="M44 9L77 21" opacity=".45"/><path d="M44 9L77 43" opacity=".45"/><path d="M44 24L77 21" opacity=".45"/><path d="M44 24L77 43" opacity=".45"/><path d="M44 40L77 21" opacity=".45"/><path d="M44 40L77 43" opacity=".45"/><path d="M44 55L77 21" opacity=".45"/><path d="M44 55L77 43" opacity=".45"/><path d="M11 32L44 24 77 43" stroke-width="2.3"/><circle cx="11" cy="18" r="4.1" fill="var(--bg)" stroke="currentColor"/><circle cx="11" cy="32" r="4.1" fill="currentColor" stroke="currentColor"/><circle cx="11" cy="46" r="4.1" fill="var(--bg)" stroke="currentColor"/><circle cx="44" cy="9" r="4.1" fill="var(--bg)" stroke="currentColor"/><circle cx="44" cy="24" r="4.1" fill="var(--point)" stroke="var(--point)"/><circle cx="44" cy="40" r="4.1" fill="var(--bg)" stroke="currentColor"/><circle cx="44" cy="55" r="4.1" fill="var(--bg)" stroke="currentColor"/><circle cx="77" cy="21" r="4.1" fill="var(--bg)" stroke="currentColor"/><circle cx="77" cy="43" r="4.1" fill="currentColor" stroke="currentColor"/></svg><h3><span lang="zh-CN" class="zh">可信机器学习与安全强化学习</span><span lang="en" class="en">Trustworthy AI & Safe RL</span></h3><p><span lang="zh-CN" class="zh">研究机器学习模型的可靠性和智能体在不确定环境中的安全决策。</span><span lang="en" class="en">Building learning systems that make safe, reliable decisions under uncertainty.</span></p></div>
     </div>
+    <p class="welcome"><span lang="zh-CN" class="zh">我很期待与不同领域的朋友交流想法、探索各种形式的合作。欢迎随时<a href="mailto:wutr@ios.ac.cn">联系我</a>！</span><span lang="en" class="en">I’m always happy to exchange ideas and explore collaborations with people in any field. <a href="mailto:wutr@ios.ac.cn">Feel free to contact me!</a></span></p>
   </section>
-  <section class="block education">
-    <div class="section-head"><h2><span lang="zh-CN" class="zh">教育经历</span><span lang="en" class="en">Education</span></h2></div>
-    <div class="degree">
-      <div class="cap"><svg aria-hidden="true" class="icon icon-cap" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m1 9 11-5L23 9l-11 5zM5 11v5q7 5 14 0v-5M22.5 10v6.5"/></svg></div>
-      <div><h3><span lang="zh-CN" class="zh">中国科学院软件研究所</span><span lang="en" class="en">Institute of Software, Chinese Academy of Sciences</span></h3>
-      <p><span lang="zh-CN" class="zh">软件工程 · 博士研究生</span><span lang="en" class="en">PhD in Software Engineering</span></p></div>
-      <span class="dates"><span lang="zh-CN" class="zh">2022.09 — 至今</span><span lang="en" class="en">Sep 2022 — Present</span></span>
-    </div>
-    <div class="degree">
-      <div class="cap"><svg aria-hidden="true" class="icon icon-cap" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m1 9 11-5L23 9l-11 5zM5 11v5q7 5 14 0v-5M22.5 10v6.5"/></svg></div>
-      <div><h3><span lang="zh-CN" class="zh">北京航空航天大学</span><span lang="en" class="en">Beihang University</span></h3>
-      <p><span lang="zh-CN" class="zh">计算机科学与技术 · 本科</span><span lang="en" class="en">Bachelor’s in Computer Science and Technology</span></p></div>
-      <span class="dates"><span lang="zh-CN" class="zh">2018.09 — 2022.06</span><span lang="en" class="en">Sep 2018 — Jun 2022</span></span>
-    </div>
+  <section class="block news">
+    <div class="section-head"><h2><span lang="zh-CN" class="zh">最新动态</span><span lang="en" class="en">News</span></h2></div>
+    <ul>
+      <li><time datetime="2026-12">2026.12</time><div><span lang="zh-CN" class="zh">我们的论文《<a href="https://arxiv.org/abs/2605.24463" target="_blank" rel="noopener noreferrer" class="">Cost-Aware Adaptive Conformal Inference for Runtime Assurance in Dynamic Environments</a>》被 <strong>ICLR 2027</strong> 录用！</span><span lang="en" class="en">Our paper ‘<a href="https://arxiv.org/abs/2605.24463" target="_blank" rel="noopener noreferrer" class="">Cost-Aware Adaptive Conformal Inference for Runtime Assurance in Dynamic Environments</a>’ was accepted by <strong>ICLR 2027</strong>!</span></div></li>
+      <li><time datetime="2026-09">2026.9</time><div><span lang="zh-CN" class="zh">我们的论文《<a href="https://doi.org/10.1109/TAC.2026.3740650" target="_blank" rel="noopener noreferrer" class="">Controlled Reach-avoid Set Computation for Discrete-time Polynomial Systems via Convex Optimization</a>》被 <strong>IEEE TAC 2026</strong> 录用！</span><span lang="en" class="en">Our paper ‘<a href="https://doi.org/10.1109/TAC.2026.3740650" target="_blank" rel="noopener noreferrer" class="">Controlled Reach-avoid Set Computation for Discrete-time Polynomial Systems via Convex Optimization</a>’ was accepted by <strong>IEEE TAC 2026</strong>!</span></div></li>
+      <li><time datetime="2026-05">2026.5</time><div><span lang="zh-CN" class="zh">我们的论文《<a href="https://proceedings.mlr.press/v306/pan26n.html" target="_blank" rel="noopener noreferrer" class="">Stochastic Minimum-Cost Reach-Avoid Reinforcement Learning</a>》被 <strong>ICML 2026</strong> 作为常规论文录用！</span><span lang="en" class="en">Our paper ‘<a href="https://proceedings.mlr.press/v306/pan26n.html" target="_blank" rel="noopener noreferrer" class="">Stochastic Minimum-Cost Reach-Avoid Reinforcement Learning</a>’ was accepted as a regular paper at <strong>ICML 2026</strong>!</span></div></li>
+    </ul>
   </section>
   <section class="block featured">
     <div class="section-head"><h2><span lang="zh-CN" class="zh">精选论文</span><span lang="en" class="en">Selected Publications</span></h2><a href="publications.html"><span lang="zh-CN" class="zh">全部论文</span><span lang="en" class="en">All publications</span> <svg aria-hidden="true" class="icon icon-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12h19m-7-7 7 7-7 7"/></svg></a></div>
+    <article class="paper" data-type="conference">
+    <div class="venue"><span>ICLR</span>2027</div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://arxiv.org/abs/2605.24463" target="_blank" rel="noopener noreferrer" class="">Cost-Aware Adaptive Conformal Inference for Runtime Assurance in Dynamic Environments <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline"><strong>Taoran Wu</strong>, Jingduo Pan, Luke Ong, Bai Xue</p>
+      <p class="details">International Conference on Learning Representations · <a href="https://arxiv.org/abs/2605.24463" target="_blank" rel="noopener noreferrer" class="">arXiv</a> · <span lang="zh-CN" class="zh">已录用</span><span lang="en" class="en">Accepted</span></p>
+    </div>
+  </article>
     <article class="paper" data-type="journal">
     <div class="venue"><span>IEEE TAC</span>2026</div>
     <div class="reference">
       <h3 lang="en"><a href="https://doi.org/10.1109/TAC.2026.3740650" target="_blank" rel="noopener noreferrer" class="">Controlled Reach-Avoid Set Computation for Discrete-Time Polynomial Systems via Convex Optimization <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
       <p class="byline"><strong>Taoran Wu</strong>, Yiling Xue, Dejin Ren, Arvind Easwaran, Martin Fränzle, Bai Xue</p>
       <p class="details">IEEE Transactions on Automatic Control · <a href="https://arxiv.org/abs/2506.06679" target="_blank" rel="noopener noreferrer" class="">arXiv</a></p>
-    </div>
-  </article>
-    <article class="paper" data-type="conference">
-    <div class="venue"><span>ICML</span>2026</div>
-    <div class="reference">
-      <h3 lang="en"><a href="https://proceedings.mlr.press/v306/pan26n.html" target="_blank" rel="noopener noreferrer" class="">Stochastic Minimum-Cost Reach-Avoid Reinforcement Learning <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
-      <p class="byline">Jingduo Pan, <strong>Taoran Wu</strong>, Yiling Xue, Bai Xue</p>
-      <p class="details">International Conference on Machine Learning · <a href="https://arxiv.org/abs/2605.11975" target="_blank" rel="noopener noreferrer" class="">arXiv</a></p>
     </div>
   </article>
     <article class="paper" data-type="conference">
@@ -224,32 +186,43 @@
       <p class="details">ACM International Conference on Hybrid Systems: Computation and Control · <a href="https://arxiv.org/abs/2603.01918" target="_blank" rel="noopener noreferrer" class="">arXiv</a></p>
     </div>
   </article>
-    <article class="paper" data-type="journal">
-    <div class="venue"><span>SCP</span>2026</div>
+    <article class="paper" data-type="conference">
+    <div class="venue"><span>FM</span>2024</div>
     <div class="reference">
-      <h3 lang="en"><a href="https://doi.org/10.1016/j.scico.2026.103498" target="_blank" rel="noopener noreferrer" class="">PyBDR: Design and Usage of a Toolkit for Set-Boundary Based Reachability Analysis <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
-      <p class="byline"><strong>Taoran Wu</strong>, Jianqiang Ding, Zhen Liang, Shankar A. Deka, Bai Xue</p>
-      <p class="details">Science of Computer Programming · <a href="https://github.com/ASAG-ISCAS/PyBDR" target="_blank" rel="noopener noreferrer" class=""><span lang="zh-CN" class="zh">代码</span><span lang="en" class="en">Code</span></a></p>
+      <h3 lang="en"><a href="https://doi.org/10.1007/978-3-031-71177-0_10" target="_blank" rel="noopener noreferrer" class="">PyBDR: Set-Boundary Based Reachability Analysis Toolkit in Python <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline">Jianqiang Ding<sup>*</sup>, <strong>Taoran Wu</strong><sup>*</sup>, Zhen Liang, Bai Xue</p>
+      <p class="details">International Symposium on Formal Methods · <a href="https://asag-iscas.github.io/docs.pybdr/" target="_blank" rel="noopener noreferrer" class=""><span lang="zh-CN" class="zh">工具文档</span><span lang="en" class="en">Docs</span></a></p>
     </div>
   </article>
+    <p class="equal-note"><sup>*</sup> <span lang="zh-CN" class="zh">共同第一作者</span><span lang="en" class="en">These authors contributed equally and share first authorship.</span></p>
+  </section>
+  <section class="block tools">
+    <div class="section-head"><h2><span lang="zh-CN" class="zh">开源工具</span><span lang="en" class="en">Open-Source Tools</span></h2></div>
+    <div class="tool">
+      <figure>
+        <a href="https://asag-iscas.github.io/docs.pybdr/docs/overview" target="_blank" rel="noopener noreferrer" class=""><img width="800" height="800" loading="lazy" src="assets/pybdr-lotka-volterra.png" alt="PyBDR · Lotka–Volterra"></a>
+        <figcaption><span lang="zh-CN" class="zh">Lotka–Volterra 模型</span><span lang="en" class="en">Lotka–Volterra model</span></figcaption>
+      </figure>
+      <div>
+        <h3><a href="https://asag-iscas.github.io/docs.pybdr/" target="_blank" rel="noopener noreferrer" class="">PyBDR <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p><span lang="zh-CN" class="zh">我们开发了开源 Python 工具包 PyBDR，用于计算和可视化非线性系统的可达集。它通过跟踪初始集合边界的演化，减小长时间计算中累积的近似误差。</span><span lang="en" class="en">We developed PyBDR, an open-source Python toolkit for computing and visualizing reachable sets of nonlinear systems. Tracking the boundary of the initial set can reduce the approximation errors that accumulate over long time horizons.</span></p>
+        <p class="comparison"><span lang="zh-CN" class="zh">在这个 Lotka–Volterra 模型示例中，蓝色表示采用边界分析后的结果，橙色表示基准方法的结果。蓝色区域更小，对可达集的估计也更精确。</span><span lang="en" class="en">In this Lotka–Volterra example, boundary analysis (blue) gives a tighter enclosure of the reachable states than the baseline method (orange).</span></p>
+        <a href="https://asag-iscas.github.io/docs.pybdr/" target="_blank" rel="noopener noreferrer" class="docs"><span lang="zh-CN" class="zh">查看 PyBDR 文档</span><span lang="en" class="en">Explore the documentation</span> <svg aria-hidden="true" class="icon icon-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12h19m-7-7 7 7-7 7"/></svg></a>
+      </div>
+    </div>
   </section>
   <div class="block milestones">
     <section class="honors">
       <div class="section-head"><h2><span lang="zh-CN" class="zh">荣誉与奖励</span><span lang="en" class="en">Honors & Awards</span></h2></div>
-      <ul><li><time>2025</time><div><span lang="zh-CN" class="zh">王希季奖学金</span><span lang="en" class="en">Wang Xiji Scholarship</span></div></li><li><time>2024</time><div><span lang="zh-CN" class="zh">国家奖学金</span><span lang="en" class="en">National Scholarship</span></div></li><li><time>2022</time><div><span lang="zh-CN" class="zh">北京航空航天大学优秀毕业生</span><span lang="en" class="en">Outstanding Graduate, Beihang University</span></div></li><li><time>2021</time><div><span lang="zh-CN" class="zh">第 31 届冯如杯一等奖（机械与控制类）</span><span lang="en" class="en">First Prize, 31st Feng Ru Cup (Mechanics and Control)</span></div></li></ul>
+      <ul><li><div><span lang="zh-CN" class="zh">王希季奖学金</span><span lang="en" class="en">Wang Xiji Scholarship</span></div><time>2025</time></li><li><div><span lang="zh-CN" class="zh">国家奖学金</span><span lang="en" class="en">National Scholarship</span></div><time>2024</time></li><li><div><span lang="zh-CN" class="zh">博士生一等学业奖学金</span><span lang="en" class="en">First-Class Academic Scholarship for Doctoral Students</span></div></li><li><div><span lang="zh-CN" class="zh">北京航空航天大学优秀毕业生</span><span lang="en" class="en">Outstanding Graduate, Beihang University</span></div><time>2022</time></li></ul>
     </section>
-    <div class="activity">
-      <section>
-        <div class="section-head"><h2><span lang="zh-CN" class="zh">学术服务</span><span lang="en" class="en">Academic Service</span></h2></div>
-        <p><a href="https://skoge.folk.ntnu.no/prost/proceedings/ifac2026_IFACWC26_preprints/IFAC26_ContentListMedia_2.html#:~:text=TuB09" target="_blank" rel="noopener noreferrer" class=""><span lang="zh-CN" class="zh">IFAC 世界大会 · 分会主席</span><span lang="en" class="en">IFAC World Congress · Session Chair</span> <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></p>
-        <p class="muted">Statistical Inference · <span lang="zh-CN" class="zh">韩国釜山，2026</span><span lang="en" class="en">Busan, South Korea, 2026</span></p>
-      </section>
-      <section>
-        <div class="section-head"><h2><span lang="zh-CN" class="zh">学术汇报</span><span lang="en" class="en">Talks</span></h2></div>
-        <p><a href="https://klss.ios.ac.cn/2025/07/4449.html" target="_blank" rel="noopener noreferrer" class=""><span lang="zh-CN" class="zh">基于集合边界分析的可达性计算</span><span lang="en" class="en">Reachability Computation via Set-Boundary Analysis</span> <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></p>
-        <p class="muted"><span lang="zh-CN" class="zh">中国科学院软件研究所「知行融创」论坛 · 2025.06.25</span><span lang="en" class="en">Zhixing Rongchuang Forum, ISCAS · Jun 25, 2025</span></p>
-      </section>
-    </div>
+    <section class="activity">
+      <div class="section-head"><h2><span lang="zh-CN" class="zh">学术服务</span><span lang="en" class="en">Academic Service</span></h2></div>
+      <h3><span lang="zh-CN" class="zh">分会主席</span><span lang="en" class="en">Session Chair</span></h3>
+      <p><span lang="zh-CN" class="zh">2026 年 IFAC 世界大会，统计推断分会，韩国釜山</span><span lang="en" class="en">Statistical Inference, IFAC World Congress 2026, Busan, South Korea</span></p>
+      <h3><span lang="zh-CN" class="zh">审稿人</span><span lang="en" class="en">Reviewer</span></h3>
+      <p><span lang="zh-CN" class="zh">ICLR、IEEE L-CSS、IEEE CDC、ACC 等会议和期刊</span><span lang="en" class="en">ICLR, IEEE Control Systems Letters (L-CSS), IEEE CDC, ACC and other venues</span></p>
+    </section>
   </div>
   </main>
   <footer class="wrap">

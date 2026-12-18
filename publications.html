@@ -1,16 +1,16 @@
 <!doctype html>
-<html lang="zh-CN" data-page="publications">
+<html lang="en" data-page="publications">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>论文发表 · Taoran Wu</title>
+  <title>Publications · Taoran Wu</title>
   <meta name="description" content="吴陶然的学术论文与预印本。Publications by Taoran Wu on reachability analysis, safety verification and safe learning.">
-  <meta property="og:title" content="论文发表 · Taoran Wu">
+  <meta property="og:title" content="Publications · Taoran Wu">
   <meta property="og:url" content="https://taoranwu.github.io/publications.html">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://taoranwu.github.io/assets/taoran-wu.webp">
   <link rel="canonical" href="https://taoranwu.github.io/publications.html">
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/mark.svg?v=2" type="image/svg+xml">
   <script>
     (() => {
       const root = document.documentElement;
@@ -22,22 +22,21 @@
       } catch {}
       if (['en','zh-CN'].includes(query.get('lang'))) lang = query.get('lang');
       if (['light','dark'].includes(query.get('theme'))) theme = query.get('theme');
-      if (lang === 'en') root.lang = lang;
+      if (lang === 'zh-CN') root.lang = lang;
       root.dataset.theme = theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
       if (theme) root.dataset.manual = 'true';
     })();
   </script>
-  <link rel="stylesheet" href="assets/style.css">
-  <script src="assets/site.js" defer></script>
+  <link rel="stylesheet" href="assets/style.css?v=2">
+  <script src="assets/site.js?v=2" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main"><span lang="zh-CN" class="zh">跳至正文</span><span lang="en" class="en">Skip to content</span></a>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="index.html" aria-label="Taoran Wu"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 46" fill="none" aria-hidden="true">
-  <g stroke="currentColor" stroke-width="1.85">
-    <ellipse cx="25" cy="23" rx="22" ry="9.5" transform="rotate(-68 25 23)"/><ellipse cx="25" cy="23" rx="22" ry="9.5" transform="rotate(-47 25 23)"/><ellipse cx="25" cy="23" rx="22" ry="9.5" transform="rotate(-26 25 23)"/><ellipse cx="25" cy="23" rx="22" ry="9.5" transform="rotate(-5 25 23)"/><ellipse cx="25" cy="23" rx="22" ry="9.5" transform="rotate(16 25 23)"/>
-  </g>
+      <a class="brand" href="index.html" aria-label="Taoran Wu"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 48" fill="none" aria-hidden="true">
+  <path fill="currentColor" d="M6 5H43L40 15H38C39 9 37 8 32 8H27L17 38Q16 41 23 41L22 43H2L3 41Q9 41 10 38L20 8H15Q7 8 4 15H2Z"/>
+  <path fill="currentColor" d="M25 17H38L37 19Q33 19 33 21L34 35L44 17H47L49 35L57 21Q59 18 53 18L54 16H64L63 18Q61 18 59 22L47 43H44L42 25L32 43H29L27 22Q27 19 24 19Z"/>
 </svg><span>Taoran Wu</span></a>
       <nav>
         <a href="index.html"><span lang="zh-CN" class="zh">首页</span><span lang="en" class="en">Home</span></a>
@@ -64,8 +63,20 @@
     </div>
     <label class="search"><svg aria-hidden="true" class="icon icon-search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input type="search" id="search" autocomplete="off" data-cn="搜索论文、作者或年份" data-en="Search papers, authors or years"></label>
   </div>
+  <p class="equal-note"><sup>*</sup> <span lang="zh-CN" class="zh">共同第一作者</span><span lang="en" class="en">These authors contributed equally and share first authorship.</span></p>
   <div id="results" class="visually-hidden" role="status"></div>
   <div class="bibliography">
+    <section class="year" data-year="2027">
+      <h2>2027</h2>
+      <div><article class="paper" data-type="conference">
+    <div class="venue"><span>ICLR</span><span lang="zh-CN" class="zh">会议</span><span lang="en" class="en">Conference</span></div>
+    <div class="reference">
+      <h3 lang="en"><a href="https://arxiv.org/abs/2605.24463" target="_blank" rel="noopener noreferrer" class="">Cost-Aware Adaptive Conformal Inference for Runtime Assurance in Dynamic Environments <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+      <p class="byline"><strong>Taoran Wu</strong>, Jingduo Pan, Luke Ong, Bai Xue</p>
+      <p class="details">International Conference on Learning Representations · <a href="https://arxiv.org/abs/2605.24463" target="_blank" rel="noopener noreferrer" class="">arXiv</a> · <span lang="zh-CN" class="zh">已录用</span><span lang="en" class="en">Accepted</span></p>
+    </div>
+  </article></div>
+    </section>
     <section class="year" data-year="2026">
       <h2>2026</h2>
       <div><article class="paper" data-type="journal">
@@ -104,15 +115,15 @@
     <div class="venue"><span>SCP</span><span lang="zh-CN" class="zh">期刊</span><span lang="en" class="en">Journal</span></div>
     <div class="reference">
       <h3 lang="en"><a href="https://doi.org/10.1016/j.scico.2026.103498" target="_blank" rel="noopener noreferrer" class="">PyBDR: Design and Usage of a Toolkit for Set-Boundary Based Reachability Analysis <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
-      <p class="byline"><strong>Taoran Wu</strong>, Jianqiang Ding, Zhen Liang, Shankar A. Deka, Bai Xue</p>
-      <p class="details">Science of Computer Programming · <a href="https://github.com/ASAG-ISCAS/PyBDR" target="_blank" rel="noopener noreferrer" class=""><span lang="zh-CN" class="zh">代码</span><span lang="en" class="en">Code</span></a></p>
+      <p class="byline"><strong>Taoran Wu</strong><sup>*</sup>, Jianqiang Ding<sup>*</sup>, Zhen Liang, Shankar A. Deka, Bai Xue</p>
+      <p class="details">Science of Computer Programming · <a href="https://asag-iscas.github.io/docs.pybdr/" target="_blank" rel="noopener noreferrer" class=""><span lang="zh-CN" class="zh">工具文档</span><span lang="en" class="en">Docs</span></a></p>
     </div>
   </article>
       <article class="paper" data-type="conference">
     <div class="venue"><span>AAAI</span><span lang="zh-CN" class="zh">会议</span><span lang="en" class="en">Conference</span></div>
     <div class="reference">
       <h3 lang="en"><a href="https://doi.org/10.1609/aaai.v40i42.40890" target="_blank" rel="noopener noreferrer" class="">Efficient Verification and Falsification of ReLU Neural Barrier Certificates <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
-      <p class="byline">Dejin Ren, Yiling Xue, <strong>Taoran Wu</strong>, Bai Xue</p>
+      <p class="byline">Dejin Ren<sup>*</sup>, Yiling Xue<sup>*</sup>, <strong>Taoran Wu</strong>, Bai Xue</p>
       <p class="details">AAAI Conference on Artificial Intelligence</p>
     </div>
   </article>
@@ -155,14 +166,6 @@
       <p class="byline">Zhipeng Cao, Nikolaus Vertovec, Luke Ong, <strong>Taoran Wu</strong>, Bai Xue</p>
       <p class="details">Preprints.org</p>
     </div>
-  </article>
-      <article class="paper" data-type="preprint">
-    <div class="venue"><span>arXiv</span><span lang="zh-CN" class="zh">预印本</span><span lang="en" class="en">Preprint</span></div>
-    <div class="reference">
-      <h3 lang="en"><a href="https://arxiv.org/abs/2605.24463" target="_blank" rel="noopener noreferrer" class="">Cost-Aware Adaptive Conformal Inference for Runtime Assurance in Dynamic Environments <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
-      <p class="byline"><strong>Taoran Wu</strong>, Jingduo Pan, Luke Ong, Bai Xue</p>
-      <p class="details">arXiv 2605.24463</p>
-    </div>
   </article></div>
     </section>
     <section class="year" data-year="2025">
@@ -171,7 +174,7 @@
     <div class="venue"><span>NN</span><span lang="zh-CN" class="zh">期刊</span><span lang="en" class="en">Journal</span></div>
     <div class="reference">
       <h3 lang="en"><a href="https://doi.org/10.1016/j.neunet.2024.106949" target="_blank" rel="noopener noreferrer" class="">BIRDNN: Behavior-Imitation Based Repair for Deep Neural Networks <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
-      <p class="byline">Zhen Liang, <strong>Taoran Wu</strong>, Changyuan Zhao, Wanwei Liu, Bai Xue, Wenjing Yang, Ji Wang, Wanrong Huang</p>
+      <p class="byline">Zhen Liang<sup>*</sup>, <strong>Taoran Wu</strong><sup>*</sup>, Changyuan Zhao, Wanwei Liu, Bai Xue, Wenjing Yang, Ji Wang, Wanrong Huang</p>
       <p class="details">Neural Networks</p>
     </div>
   </article>
@@ -214,8 +217,8 @@
     <div class="venue"><span>FM</span><span lang="zh-CN" class="zh">会议</span><span lang="en" class="en">Conference</span></div>
     <div class="reference">
       <h3 lang="en"><a href="https://doi.org/10.1007/978-3-031-71177-0_10" target="_blank" rel="noopener noreferrer" class="">PyBDR: Set-Boundary Based Reachability Analysis Toolkit in Python <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
-      <p class="byline">Jianqiang Ding, <strong>Taoran Wu</strong>, Zhen Liang, Bai Xue</p>
-      <p class="details">International Symposium on Formal Methods · <a href="https://github.com/ASAG-ISCAS/PyBDR" target="_blank" rel="noopener noreferrer" class=""><span lang="zh-CN" class="zh">代码</span><span lang="en" class="en">Code</span></a></p>
+      <p class="byline">Jianqiang Ding<sup>*</sup>, <strong>Taoran Wu</strong><sup>*</sup>, Zhen Liang, Bai Xue</p>
+      <p class="details">International Symposium on Formal Methods · <a href="https://asag-iscas.github.io/docs.pybdr/" target="_blank" rel="noopener noreferrer" class=""><span lang="zh-CN" class="zh">工具文档</span><span lang="en" class="en">Docs</span></a></p>
     </div>
   </article>
       <article class="paper" data-type="conference">

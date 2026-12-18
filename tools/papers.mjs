@@ -1,6 +1,12 @@
 // List publications within each year in display order. Set featured to show on the home page.
 export const papers = [
   {
+    year: 2027, type: 'conference', label: 'ICLR', featured: true, accepted: true,
+    title: 'Cost-Aware Adaptive Conformal Inference for Runtime Assurance in Dynamic Environments',
+    authors: 'Taoran Wu, Jingduo Pan, Luke Ong, Bai Xue',
+    venue: 'International Conference on Learning Representations', arxiv: '2605.24463'
+  },
+  {
     year: 2026, type: 'journal', label: 'IEEE TAC', featured: true,
     title: 'Controlled Reach-Avoid Set Computation for Discrete-Time Polynomial Systems via Convex Optimization',
     authors: 'Taoran Wu, Yiling Xue, Dejin Ren, Arvind Easwaran, Martin Fränzle, Bai Xue',
@@ -8,7 +14,7 @@ export const papers = [
     doi: '10.1109/TAC.2026.3740650', arxiv: '2506.06679'
   },
   {
-    year: 2026, type: 'conference', label: 'ICML', featured: true,
+    year: 2026, type: 'conference', label: 'ICML',
     title: 'Stochastic Minimum-Cost Reach-Avoid Reinforcement Learning',
     authors: 'Jingduo Pan, Taoran Wu, Yiling Xue, Bai Xue',
     venue: 'International Conference on Machine Learning',
@@ -29,15 +35,15 @@ export const papers = [
     arxiv: '2504.01638'
   },
   {
-    year: 2026, type: 'journal', label: 'SCP', featured: true,
+    year: 2026, type: 'journal', label: 'SCP', coFirst: true,
     title: 'PyBDR: Design and Usage of a Toolkit for Set-Boundary Based Reachability Analysis',
     authors: 'Taoran Wu, Jianqiang Ding, Zhen Liang, Shankar A. Deka, Bai Xue',
     venue: 'Science of Computer Programming',
     doi: '10.1016/j.scico.2026.103498',
-    code: 'https://github.com/ASAG-ISCAS/PyBDR'
+    docs: 'https://asag-iscas.github.io/docs.pybdr/'
   },
   {
-    year: 2026, type: 'conference', label: 'AAAI',
+    year: 2026, type: 'conference', label: 'AAAI', coFirst: true,
     title: 'Efficient Verification and Falsification of ReLU Neural Barrier Certificates',
     authors: 'Dejin Ren, Yiling Xue, Taoran Wu, Bai Xue',
     venue: 'AAAI Conference on Artificial Intelligence',
@@ -76,13 +82,7 @@ export const papers = [
     venue: 'Preprints.org', url: 'https://www.preprints.org/manuscript/202610.2109'
   },
   {
-    year: 2026, type: 'preprint', label: 'arXiv',
-    title: 'Cost-Aware Adaptive Conformal Inference for Runtime Assurance in Dynamic Environments',
-    authors: 'Taoran Wu, Jingduo Pan, Luke Ong, Bai Xue',
-    venue: 'arXiv', arxiv: '2605.24463'
-  },
-  {
-    year: 2025, type: 'journal', label: 'NN',
+    year: 2025, type: 'journal', label: 'NN', coFirst: true,
     title: 'BIRDNN: Behavior-Imitation Based Repair for Deep Neural Networks',
     authors: 'Zhen Liang, Taoran Wu, Changyuan Zhao, Wanwei Liu, Bai Xue, Wenjing Yang, Ji Wang, Wanrong Huang',
     venue: 'Neural Networks',
@@ -116,12 +116,12 @@ export const papers = [
     doi: '10.23919/ACC60939.2024.10644778'
   },
   {
-    year: 2024, type: 'conference', label: 'FM',
+    year: 2024, type: 'conference', label: 'FM', featured: true, coFirst: true,
     title: 'PyBDR: Set-Boundary Based Reachability Analysis Toolkit in Python',
     authors: 'Jianqiang Ding, Taoran Wu, Zhen Liang, Bai Xue',
     venue: 'International Symposium on Formal Methods',
     doi: '10.1007/978-3-031-71177-0_10',
-    code: 'https://github.com/ASAG-ISCAS/PyBDR'
+    docs: 'https://asag-iscas.github.io/docs.pybdr/'
   },
   {
     year: 2024, type: 'conference', label: 'CAV',

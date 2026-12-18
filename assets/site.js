@@ -84,6 +84,7 @@ function filterPapers() {
     section.hidden = !visible;
     count += visible;
   }
+  document.querySelector('.equal-note').hidden = !document.querySelector('.paper:not([hidden]) .byline sup');
   document.getElementById('empty').hidden = count !== 0;
   document.getElementById('results').textContent = choose('共 '+count+' 项成果',count+(count===1?' result':' results'));
 }
