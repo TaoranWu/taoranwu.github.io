@@ -207,7 +207,7 @@ function layout(isHome) {
       if (theme) root.dataset.manual = 'true';
     })();
   </script>
-  <link rel="stylesheet" href="assets/style.css?v=7">
+  <link rel="stylesheet" href="assets/style.css?v=8">
   <script src="assets/site.js?v=2" defer></script>
 </head>
 <body id="top">

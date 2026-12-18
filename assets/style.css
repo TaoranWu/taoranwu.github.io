@@ -116,11 +116,8 @@ html[lang=en] .interests h3 {letter-spacing: -.012em}
 }
 .welcome {
   margin: 30px 0 0;
-  padding: 14px 18px;
-  border-left: 3px solid var(--blue);
-  background: var(--wash);
   color: var(--ink);
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 500;
   line-height: 1.55;
   text-wrap: pretty;
@@ -244,7 +241,7 @@ footer .icon {width: 16px}
   .interests > div+div:before {display: none}
   .diagram {grid-row: span 2; width: 62px; height: 46px; margin: 0}
   .interests p {margin-top: 5px; line-height: 1.76}
-  .welcome {margin-top: 25px; padding: 12px 14px; font-size: 18px}
+  .welcome {margin-top: 25px}
   .news li {grid-template-columns: 1fr; row-gap: 4px; font-size: 15.5px}
   .news time {font-size: 14px; color: var(--accent)}
   .news li+li {margin-top: 20px}
