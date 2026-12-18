@@ -111,6 +111,10 @@ const home = `
     <ul>
       ${newsEntry('2026.12','ICLR')}
       ${newsEntry('2026.9','IEEE TAC','Controlled Reach-avoid Set Computation for Discrete-time Polynomial Systems via Convex Optimization')}
+      <li><time datetime="2026-08">2026.8</time><div>${bi(
+        '我受邀在<strong class="workshop">2026中比信息物理系统前沿研讨会</strong>上作学术汇报。',
+        'I was invited to give a talk at the <strong class="workshop">2026 China-Belgium Workshop on Recent Advances in Cyber-Physical Systems</strong>.'
+      )}</div></li>
       ${newsEntry('2026.5','ICML')}
     </ul>
   </section>
@@ -122,8 +126,7 @@ const home = `
     ${heading('开源工具','Open-Source Tools')}
     <div class="tool">
       <figure>
-        ${ext(pybdr+'docs/overview', '<img width="800" height="800" loading="lazy" src="assets/pybdr-lotka-volterra.png" alt="PyBDR · Lotka–Volterra">')}
-        <figcaption>${bi('Lotka–Volterra 模型','Lotka–Volterra model')}</figcaption>
+        ${ext(pybdr+'docs/overview', '<img width="800" height="800" loading="lazy" src="assets/pybdr-lotka-volterra.png" alt="PyBDR · Reachability analysis">')}
       </figure>
       <div>
         <h3>${ext(pybdr,bi('PyBDR · 基于集合边界分析的 Python 可达性工具包','PyBDR · Boundary-Based Reachability Analysis in Python')+' '+icon('external'))}</h3>
@@ -146,26 +149,7 @@ const home = `
       <h3>${bi('审稿人','Reviewer')}</h3>
       <p>${bi('ICLR、IEEE L-CSS、IEEE CDC、ACC 等会议和期刊','ICLR, IEEE Control Systems Letters (L-CSS), IEEE CDC, ACC and other venues')}</p>
     </section>
-  </div>
-  <details id="visitors">
-    <summary>${icon('language')}${bi('访客地图','Visitor Map')}<small>${bi('近 30 天','Last 30 days')}</small></summary>
-    <div class="map-body">
-      <div class="world">
-        <canvas width="360" height="360" tabindex="0" role="img" data-cn="三维访客地图，拖动或使用方向键旋转" data-en="Visitor globe. Drag or use arrow keys to rotate." aria-describedby="visitor-total"></canvas>
-        <button type="button" class="spin" hidden>
-          <span class="pause">${bi('暂停旋转','Pause rotation')}</span>
-          <span class="play">${bi('开始旋转','Start rotation')}</span>
-        </button>
-      </div>
-      <div class="map-stats">
-        <h3 id="visitor-total" role="status">${bi('正在加载访客统计…','Loading visitor counts…')}</h3>
-        <ol class="places"></ol>
-        <p>${bi('每小时汇总一次首页访问，按 IP 估算所在国家或地区。','Homepage views are aggregated hourly by country or region, estimated from IP addresses.')}</p>
-        <p>${bi('公开统计','Public statistics')} · ${ext('https://librecounter.org/taoranwu.github.io/show','LibreCounter '+icon('external'))}</p>
-      </div>
-    </div>
-  </details>
-  <noscript><img src="https://librecounter.org/counter.svg" alt="" referrerpolicy="origin" width="1" height="1"></noscript>`;
+  </div>`;
 
 const years = [...new Set(papers.map(p=>p.year))].sort((a,b)=>b-a);
 const publications = `
@@ -223,8 +207,8 @@ function layout(isHome) {
       if (theme) root.dataset.manual = 'true';
     })();
   </script>
-  <link rel="stylesheet" href="assets/style.css?v=4">
-  <script src="assets/site.js?v=2" defer></script>${isHome?'\n  <script defer src="assets/visitors.js?v=1"></script>\n  <noscript><style>#visitors {display:none}</style></noscript>':''}
+  <link rel="stylesheet" href="assets/style.css?v=5">
+  <script src="assets/site.js?v=2" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">${bi('跳至正文','Skip to content')}</a>

@@ -120,15 +120,16 @@ html[lang=en] .interests h3 {letter-spacing: -.012em}
 time {color: var(--muted); font-variant-numeric: tabular-nums; font-size: 15px}
 .news time {font-weight: 600}
 .news strong {font-weight: 600}
+.news .workshop {white-space: normal}
 sup {line-height: 0; color: var(--accent); font-size: .93em; position: relative; vertical-align: baseline; top: -.28em; font-weight: 600}
 .equal-note {font-size: 14px; color: var(--muted); line-height: 1.5; margin-top: 24px}
 .controls+.equal-note {margin-top: 18px}
 .controls+.equal-note:not([hidden]) ~ .bibliography .year:first-child {padding-top: 30px}
-.tool {display: grid; grid-template-columns: 182px 1fr; align-items: center; gap: clamp(28px,4vw,54px)}
-.tool figure {margin: 0; text-align: center}
-.tool img {display: block; width: 100%; height: auto; padding: 8px; border-radius: 8px; background: white; border: 1px solid var(--rule)}
+.tool {display: grid; grid-template-columns: 128px 1fr; align-items: center; gap: clamp(24px,3vw,40px)}
+.tool:lang(zh-CN) {grid-template-columns: 110px 1fr}
+.tool figure {margin: 0}
+.tool img {display: block; width: 100%; height: auto; padding: 4px; border-radius: 6px; background: white; border: 1px solid var(--rule)}
 [data-theme=dark] .tool img {filter: brightness(.86)}
-.tool figcaption {color: var(--muted); font-size: 13px; margin-top: 6px}
 .tool h3 {font-size: 21px; letter-spacing: -.012em; line-height: 1.4; text-wrap: balance}
 .tool p {max-width: 715px; line-height: 1.75; margin-top: 12px; text-wrap: pretty}
 .milestones {display: grid; grid-template-columns: 1fr 1fr; gap: 75px; padding-bottom: 54px}
@@ -137,48 +138,6 @@ sup {line-height: 0; color: var(--accent); font-size: .93em; position: relative;
 .activity h3 {font-size: 16px; margin: 15px 0 2px}
 .activity p {text-wrap: pretty}
 .icon-external {display: inline-block; width: .85em; height: .85em; vertical-align: -.025em; color: var(--blue); stroke-width: 2}
-/* Collapsed by default. The map inherits both the page and illustration colors. */
-#visitors {border-top: 1px solid var(--rule)}
-#visitors summary {display: flex; align-items: center; gap: 12px; list-style: none; cursor: pointer; padding: 20px 4px 20px 0; font-weight: 600; color: var(--ink)}
-#visitors summary::-webkit-details-marker {display: none}
-#visitors summary:hover, #visitors summary .icon {color: var(--accent)}
-#visitors summary small {margin-left: auto; color: var(--muted); font-size: 14px; font-weight: 400}
-#visitors summary::after {content: ''; width: 8px; height: 8px; margin: -4px 2px 0 6px; border-right: 1.7px solid var(--accent); border-bottom: 1.7px solid var(--accent); transform: rotate(45deg)}
-#visitors[open] summary::after {transform: rotate(225deg); margin-top: 4px}
-.map-body {display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 6%; padding: 0 6% 35px}
-.world[hidden]+.map-stats {grid-column: 1/-1; justify-self: center}
-.world {display: grid; justify-items: center; min-width: 0}
-.world canvas {display: block; width: min(100%,364px); height: auto; aspect-ratio: 1; cursor: grab; touch-action: pan-y; border-radius: 50%}
-.world canvas:active {cursor: grabbing}
-.spin {display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; padding: 8px 12px}
-.spin::before {content: ''; width: 4px; height: 10px; border-inline: 1.8px solid}
-.spin[aria-pressed=false]::before {width: 0; height: 0; border: 6px solid transparent; border-left: 9px solid; border-right: 0}
-.spin[aria-pressed=true] .play, .spin[aria-pressed=false] .pause {display: none}
-.spin:hover {color: var(--accent)}
-.map-stats {min-width: 0; max-width: 370px}
-.map-stats h3 {font: 500 26px/1.4 var(--serif); letter-spacing: -.02em}
-.map-stats p {font-size: 14px; color: var(--muted); margin-top: 6px; text-wrap: pretty}
-.map-stats p:first-of-type {margin-top: 18px}
-.map-stats a:hover {text-decoration: underline; text-underline-offset: 4px}
-.places {margin: 0; padding: 0; list-style: none; max-height: 210px; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--rule) transparent}
-.places:not(:empty) {margin-top: 16px}
-.places button {display: flex; align-items: center; justify-content: space-between; text-align: left; gap: 12px; width: 100%; color: var(--body); border-bottom: 1px solid var(--soft); font-size: 15px; padding: 8px 6px; line-height: 25px}
-.places button:disabled {cursor: auto}
-.places button span {color: var(--accent); font-variant-numeric: tabular-nums; font-weight: 600}
-.places button:hover, .places button:focus-visible, .places button[aria-current=true] {color: var(--accent); background: var(--wash)}
-.places button:focus-visible {outline-offset: -2px}
-@media (max-width: 900px) {
-  .map-body {padding-inline: 0}
-}
-@media (max-width: 730px) {
-  #visitors summary {gap: 9px; font-size: 15px}
-  #visitors summary small {font-size: 13px}
-  .map-body {grid-template-columns: 1fr; justify-items: center; gap: 15px}
-  .world canvas {width: min(78vw,308px)}
-  .map-stats {width: 100%}
-  .map-stats h3 {font-size: 23px}
-}
-
 footer {border-top: 1px solid var(--rule); justify-content: space-between; color: var(--muted); font-size: 14px; padding: 24px 0 35px}
 footer a {gap: 8px; color: inherit}
 footer .icon {width: 16px}
@@ -280,7 +239,7 @@ footer .icon {width: 16px}
   .tool {display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 22px}
   .tool h3 {font-size: 19px}
   .tool p {font-size: 15px; margin-top: 9px}
-  .tool figure {width: min(70%,222px); align-self: center}
+  .tool figure {width: min(55%,160px); align-self: center}
   .milestones {grid-template-columns: 1fr; gap: 33px; font-size: 15px}
   .pub-top {padding: 35px 0 24px}
   .pub-top h1, html[lang=en] .pub-top h1 {font-size: 34px}
@@ -340,7 +299,7 @@ footer .icon {width: 16px}
   a {transition: none}
 }
 @media print {
-  header, footer, #visitors, .controls, .section-head a, .field {display: none}
+  header, footer, .controls, .section-head a, .field {display: none}
   :root {--ink: black!important; --bg: white!important; --body: #222!important; --muted: #444!important; --accent: #18468e!important; color-scheme: light!important}
   .wrap {width: 100%}
   .paper, .tool, .milestones {break-inside: avoid}
