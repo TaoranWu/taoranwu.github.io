@@ -1,0 +1,36 @@
+name: Update visitor globe
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency: visitor-globe
+
+jobs:
+  update:
+    if: github.repository == 'TaoranWu/taoranwu.github.io' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Read 30-day aggregate counts
+        run: node tools/visitor-stats.mjs "$RUNNER_TEMP/visitors.json"
+      - name: Publish changed counts separately from the homepage
+        run: |
+          if git ls-remote --exit-code --heads origin visitor-data; then
+            git fetch --depth=1 origin refs/heads/visitor-data
+            git switch -c visitor-data FETCH_HEAD
+          else
+            git switch --orphan visitor-data
+          fi
+          cp "$RUNNER_TEMP/visitors.json" visitors.json
+          git add visitors.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh regional totals'
+            git push origin HEAD:visitor-data
+          fi
