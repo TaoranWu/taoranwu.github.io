@@ -60,8 +60,7 @@ header {border-bottom: 1px solid var(--rule); background: var(--bg); position: s
 html {scroll-padding-top: 85px}
 .bar, .brand, nav, .prefs, .prefs button, .links, .links a, .scholar, footer, footer a, .section-head a, .search {display: flex; align-items: center}
 .bar {height: 78px; gap: 33px}
-.brand {margin-right: auto; gap: 12px; color: var(--ink); font: 600 23px/1 var(--serif); letter-spacing: -.038em}
-.brand svg {width: 43px; color: var(--accent)}
+.brand {margin-right: auto; white-space: nowrap; color: var(--ink); font: 600 23px/1 var(--serif); letter-spacing: -.038em}
 nav {gap: 35px; height: 100%}
 nav a {display: flex; align-items: center; position: relative; height: 100%; font-weight: 500; font-size: 15px; color: var(--body)}
 nav [aria-current] {color: var(--accent); font-weight: 600}
@@ -92,7 +91,6 @@ html[lang=en] .intro {letter-spacing: .002em; line-height: 1.7}
 .links a:hover, .scholar:hover, .section-head a:hover, .intro a:hover, .welcome a:hover, .news a:hover, .tool a:hover, .details a:hover, .reference h3 a:hover {text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px}
 .portrait {isolation: isolate; position: relative; display: grid; place-items: center; width: 100%; aspect-ratio: 1.25}
 .field {position: absolute; z-index: -1; width: 107%; height: auto; color: var(--contour); pointer-events: none}
-.math {font: italic 19px/1 'Cambria Math', Georgia, serif}
 .photo {width: 47%; aspect-ratio: 1; border-radius: 50%; background: white; overflow: hidden; box-shadow: 0 0 0 1px #426bb42e, 0 8px 32px #143b7a14; position: relative}
 .photo img {display: block; position: absolute; width: 78%; height: auto; top: 5.5%; left: 11%}
 [data-theme=dark] .photo {filter: brightness(.89)}
@@ -120,16 +118,13 @@ sup {line-height: 0; color: var(--accent); font-size: .93em; position: relative;
 .equal-note {font-size: 14px; color: var(--muted); line-height: 1.5; margin-top: 24px}
 .controls+.equal-note {margin-top: 18px}
 .controls+.equal-note:not([hidden]) ~ .bibliography .year:first-child {padding-top: 30px}
-.tool {display: grid; grid-template-columns: 228px 1fr; align-items: center; gap: clamp(30px,5vw,68px)}
+.tool {display: grid; grid-template-columns: 182px 1fr; align-items: center; gap: clamp(28px,4vw,54px)}
 .tool figure {margin: 0; text-align: center}
 .tool img {display: block; width: 100%; height: auto; padding: 8px; border-radius: 8px; background: white; border: 1px solid var(--rule)}
 [data-theme=dark] .tool img {filter: brightness(.86)}
 .tool figcaption {color: var(--muted); font-size: 13px; margin-top: 6px}
-.tool h3 {font-size: 22px; letter-spacing: -.015em}
-.tool p {max-width: 685px; line-height: 1.75; margin-top: 12px; text-wrap: pretty}
-.tool .comparison {color: var(--muted); font-size: 15px}
-.docs {display: inline-flex; gap: 8px; font-weight: 500; align-items: center; margin-top: 18px; font-size: 15px}
-.docs svg {width: 17px}
+.tool h3 {font-size: 21px; letter-spacing: -.012em; line-height: 1.4; text-wrap: balance}
+.tool p {max-width: 715px; line-height: 1.75; margin-top: 12px; text-wrap: pretty}
 .milestones {display: grid; grid-template-columns: 1fr 1fr; gap: 75px; padding-bottom: 54px}
 .honors li {display: flex; align-items: baseline; justify-content: space-between; gap: 12px}
 .honors li+li {margin-top: 14px}
@@ -206,8 +201,7 @@ footer .icon {width: 16px}
 @media (max-width: 730px) {
   .wrap {width: min(89%,560px)}
   .bar {height: 65px; gap: 18px}
-  .brand {font-size: 20px; gap: 7px}
-  .brand svg {width: 36px}
+  .brand {font-size: 20px}
   nav {gap: 16px}
   .prefs {padding-left: 15px; gap: 10px}
   .prefs #language svg {display: none}
@@ -215,7 +209,6 @@ footer .icon {width: 16px}
   .hero {display: flex; flex-direction: column-reverse; padding: 16px 0 35px; gap: 6px}
   .identity {padding: 0; text-align: center}
   .portrait {width: min(92%,320px); aspect-ratio: 1.15}
-  .math {font-size: 21px}
   .photo {width: 47%}
   h1 {font-size: 40px}
   html[lang=en] h1 {font-size: 42px}
@@ -239,7 +232,7 @@ footer .icon {width: 16px}
   .tool {display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 22px}
   .tool h3 {font-size: 19px}
   .tool p {font-size: 15px; margin-top: 9px}
-  .tool figure {width: min(75%,260px); align-self: center}
+  .tool figure {width: min(70%,222px); align-self: center}
   .milestones {grid-template-columns: 1fr; gap: 33px; font-size: 15px}
   .pub-top {padding: 35px 0 24px}
   .pub-top h1, html[lang=en] .pub-top h1 {font-size: 34px}
@@ -258,8 +251,6 @@ footer .icon {width: 16px}
 }
 @media (max-width: 560px) {
   .bar {gap: 14px}
-  .brand svg {width: 35px}
-  .brand span {display: none}
   .prefs {gap: 9px; padding-left: 14px}
   .links {gap: 8px 14px}
   .links a {gap: 6px; font-size: 14px}
@@ -272,6 +263,12 @@ footer .icon {width: 16px}
   html[lang=en] .featured h2 {font-size: 22px}
   html[lang=en] .featured .section-head a {font-size: 13px}
 }
+@media (max-width: 440px) {
+  .brand {display: none}
+  nav {gap: 23px; margin-right: auto}
+  .prefs {gap: 14px; padding-left: 0}
+  .prefs:before {display: none}
+}
 @media (max-width: 410px) {
   .links {gap: 7px 12px}
   .links a {font-size: 13px}
@@ -282,9 +279,8 @@ footer .icon {width: 16px}
   .filters button {padding: 6px 7px}
 }
 @media (max-width: 370px) {
-  .prefs:before {display: none}
-  .prefs {padding: 0; gap: 6px}
-  nav {gap: 12px}
+  .prefs {gap: 9px}
+  nav {gap: 18px}
   .pub-top .icon-scholar {display: none}
   html[lang=en] .filters button {padding: 9px 3px; font-size: 12.5px}
   html[lang=en] h1 {font-size: 36px}

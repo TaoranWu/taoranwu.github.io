@@ -2,11 +2,6 @@
 const range = n => Array.from({length: n}, (_, i) => i);
 const round = x => +x.toFixed(2);
 
-export const mark = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 48" fill="none" aria-hidden="true">
-  <path fill="currentColor" d="M6 5H43L40 15H38C39 9 37 8 32 8H27L17 38Q16 41 23 41L22 43H2L3 41Q9 41 10 38L20 8H15Q7 8 4 15H2Z"/>
-  <path fill="currentColor" d="M25 17H38L37 19Q33 19 33 21L34 35L44 17H47L49 35L57 21Q59 18 53 18L54 16H64L63 18Q61 18 59 22L47 43H44L42 25L32 43H29L27 22Q27 19 24 19Z"/>
-</svg>`;
-
 const icons = {
   mail: '<rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/>',
   scholar: '<path d="m1 9 11-5L23 9l-11 5z" fill="currentColor"/><path d="M5.5 12.8v4q6.5 4.5 13 0v-4M22.5 10v6.5"/>',
@@ -22,56 +17,62 @@ export function icon(id) {
   return `<svg aria-hidden="true" class="icon icon-${id}" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icons[id]}</svg>`;
 }
 
-// In normalized coordinates the system rotates at unit speed, with additive
-// inputs ||u|| <= 6. Each reachable set is a disk of radius r0 + 6t.
-// The group transform below changes the aspect ratio of the phase portrait.
-const start = 151, sweep = 284, rad = Math.PI/180, radius = 177, count = 45;
-function state(fraction) {
-  const theta = (start + sweep * fraction) * rad;
-  return [round(radius*Math.cos(theta)),round(radius*Math.sin(theta)),round(11+6*sweep*rad*fraction)];
+// For unit angular velocity and bounded isotropic inputs, each reachable
+// set is a disk. Sample trajectories through these disks, then project the
+// phase plane to a tilted ellipse. Only a few time slices are outlined.
+const sweep = 291 * Math.PI / 180;
+const start = 132 * Math.PI / 180;
+function state(t, offset = 0) {
+  const theta = start + sweep*t;
+  const r = 7 + 6.1*sweep*t;
+  const distance = 179 + offset*r;
+  return [round(distance*Math.cos(theta)),round(distance*Math.sin(theta)),round(r)];
 }
-function orbitLine(r) {
-  return 'M' + range(100).map(i=>{
-    const [x,y,size] = state(i/99);
-    return [round(x*(1+r*size/radius)),round(y*(1+r*size/radius))].join(' ');
-  }).join('L');
+function trajectory(offset) {
+  // Cubic Hermite segments keep the trajectories smooth at every scale.
+  const segments = 12;
+  const step = sweep / segments;
+  function handle(i, sign) {
+    const theta = start + i*step;
+    const [x,y] = state(i/segments,offset);
+    const k = sign*step/3;
+    return [round(x+k*(offset*6.1*Math.cos(theta)-y)),round(y+k*(offset*6.1*Math.sin(theta)+x))].join(' ');
+  }
+  return 'M' + handle(0,0) + range(segments).map(i =>
+    `C${handle(i,1)} ${handle(i+1,-1)} ${handle(i+1,0)}`
+  ).join('');
 }
-function drawSlice(i) {
-  const [x,y,r] = state(i/(count-1));
-  const featured = [0,14,count-1].includes(i);
-  return `<circle cx="${x}" cy="${y}" r="${r}" stroke-width="${featured?1.8:1}" stroke-opacity="${featured ? .97 : .45}" fill-opacity="${featured ? .14 : .028}"/>`;
+const paths = range(9).map(i => {
+  const middle = i === 4;
+  const edge = i === 0 || i === 8;
+  return `<path d="${trajectory((i-4)/4)}" stroke-width="${middle ? 1.8 : edge ? 1.25 : .9}" opacity="${middle ? .93 : edge ? .68 : .42}"/>`;
+});
+function slice(t) {
+  const [x,y,r] = state(t);
+  const end = t===0 || t===1;
+  const disk = `cx="${x}" cy="${y}" r="${r}"`;
+  const backing = end ? `<circle ${disk} fill="var(--bg)" fill-opacity=".92"/>` : '';
+  return `${backing}<circle ${disk} fill="currentColor" fill-opacity="${end ? .16 : .047}" stroke="currentColor" stroke-opacity="${end ? .84 : .43}" stroke-width="1.15"/>
+    <circle cx="${x}" cy="${y}" r="${end?5:3.5}" fill="var(--accent)" stroke="var(--bg)" stroke-width="1.6"/>`;
 }
-const arrow = f => {
-  const [x,y] = state(f);
-  return `<path d="M-5 -6L7 0 -5 6 -2 0Z" transform="translate(${x} ${y}) rotate(${round(start+sweep*f+90)})"/>`;
-};
 export const field = `<svg class="field" viewBox="-245 -202 490 404" fill="none" aria-hidden="true">
   <defs>
-    <pattern id="dots" x="-2" y="-2" width="14" height="14" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="currentColor"/>
-    </pattern>
-    <radialGradient id="veil"><stop stop-color="white"/><stop offset=".66" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
-    <mask id="fade"><ellipse rx="245" ry="202" fill="url(#veil)"/></mask>
+    <linearGradient id="stream" x1="0" y1="0" x2="1" y2=".4">
+      <stop stop-color="var(--point)"/>
+      <stop offset=".55" stop-color="currentColor"/>
+      <stop offset="1" stop-color="var(--accent)"/>
+    </linearGradient>
+    <radialGradient id="wash">
+      <stop offset=".5" stop-color="currentColor" stop-opacity=".1"/>
+      <stop offset="1" stop-color="currentColor" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect x="-245" y="-202" width="490" height="404" fill="url(#dots)" mask="url(#fade)" opacity=".32"/>
-  <g transform="rotate(-16) scale(1 .79)">
-    <g fill="currentColor" stroke="currentColor">
-      ${range(count).map(drawSlice).join('\n      ')}
+  <g transform="rotate(-18) scale(1 .825)">
+    <circle r="233" fill="url(#wash)"/>
+    <g stroke="url(#stream)">
+      ${paths.join('\n      ')}
     </g>
-    <g stroke="currentColor" stroke-width="1.3">
-      <path d="${orbitLine(-1)}" opacity=".42"/>
-      <path d="${orbitLine(1)}" opacity=".42"/>
-    </g>
-    <path d="${orbitLine(0)}" stroke="var(--accent)" stroke-width="1.65" stroke-linecap="round" stroke-dasharray="4 5"/>
-    <g fill="var(--accent)">
-      ${[.125,.44,.72,.9].map(arrow).join('')}
-      ${[0,14,count-1].map(i=>{const [x,y]=state(i/(count-1));return `<circle cx="${x}" cy="${y}" r="4.5"/>`}).join('')}
-    </g>
-  </g>
-  <g class="math" fill="var(--accent)" text-anchor="middle">
-    <text x="-150" y="143">X₀</text>
-    <text x="-166" y="-116">R(t₁)</text>
-    <text x="114" y="175">R(t₂)</text>
+    ${[0,.19,.39,.6,.81,1].map(slice).join('\n    ')}
   </g>
 </svg>`;
 

@@ -1,7 +1,7 @@
 // Run "node tools/build.mjs" to regenerate the two static pages. No packages required.
 import {writeFileSync} from 'node:fs';
 import {papers} from './papers.mjs';
-import {mark, icon, field, diagrams} from './graphics.mjs';
+import {icon, field, diagrams} from './graphics.mjs';
 
 const write = (file, text) => writeFileSync(new URL('../'+file, import.meta.url), text+'\n');
 const esc = s => s.replaceAll('&', '&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
@@ -87,10 +87,6 @@ const home = `
         `我于 2022 年在北京航空航天大学获得计算机科学与技术专业学士学位，同年进入中国科学院软件研究所攻读软件工程博士学位，师从${ext(advisor,'薛白教授')}。`,
         `I earned my bachelor’s degree in Computer Science and Technology at Beihang University in 2022. I’m now pursuing a PhD in Software Engineering at the Institute of Software, Chinese Academy of Sciences, advised by ${ext(advisor,'Prof. Bai Xue')}.`
       )}</p>
-      <p class="intro">${bi(
-        '我的研究结合形式化方法、控制理论与机器学习，关注自主系统的安全性。',
-        'My research combines formal methods, control theory and machine learning to make autonomous systems safer.'
-      )}</p>
       <div class="links">
         <a href="mailto:wutr@ios.ac.cn">${icon('mail')}wutr@ios.ac.cn</a>
         ${scholar}
@@ -121,7 +117,6 @@ const home = `
   <section class="block featured">
     ${heading('精选论文','Selected Publications', `<a href="publications.html">${bi('全部论文','All publications')} ${icon('arrow')}</a>`)}
     ${papers.filter(p=>p.featured).map(p=>paper(p,true)).join('\n    ')}
-    ${equalNote}
   </section>
   <section class="block tools">
     ${heading('开源工具','Open-Source Tools')}
@@ -131,16 +126,11 @@ const home = `
         <figcaption>${bi('Lotka–Volterra 模型','Lotka–Volterra model')}</figcaption>
       </figure>
       <div>
-        <h3>${ext(pybdr,'PyBDR '+icon('external'))}</h3>
+        <h3>${ext(pybdr,bi('PyBDR · 基于集合边界分析的 Python 可达性工具包','PyBDR · Boundary-Based Reachability Analysis in Python')+' '+icon('external'))}</h3>
         <p>${bi(
-          '我们开发了开源 Python 工具包 PyBDR，用于计算和可视化非线性系统的可达集。它通过跟踪初始集合边界的演化，减小长时间计算中累积的近似误差。',
-          'We developed PyBDR, an open-source Python toolkit for computing and visualizing reachable sets of nonlinear systems. Tracking the boundary of the initial set can reduce the approximation errors that accumulate over long time horizons.'
+          '我们开发的 PyBDR 可以计算并可视化非线性系统的可达集。通过跟踪初始集合边界的演化，它能减小长时间计算中累积的近似误差。',
+          'We developed PyBDR to compute and visualize the states a nonlinear system can reach. By tracking how the boundary of the initial set evolves, PyBDR can reduce the approximation errors that accumulate over time.'
         )}</p>
-        <p class="comparison">${bi(
-          '在这个 Lotka–Volterra 模型示例中，蓝色表示采用边界分析后的结果，橙色表示基准方法的结果。蓝色区域更小，对可达集的估计也更精确。',
-          'In this Lotka–Volterra example, boundary analysis (blue) gives a tighter enclosure of the reachable states than the baseline method (orange).'
-        )}</p>
-        ${ext(pybdr,bi('查看 PyBDR 文档','Explore the documentation')+' '+icon('arrow'),'docs')}
       </div>
     </div>
   </section>
@@ -198,7 +188,6 @@ function layout(isHome) {
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://taoranwu.github.io/assets/taoran-wu.webp">
   <link rel="canonical" href="${url}">
-  <link rel="icon" href="assets/mark.svg?v=2" type="image/svg+xml">
   <script>
     (() => {
       const root = document.documentElement;
@@ -215,14 +204,14 @@ function layout(isHome) {
       if (theme) root.dataset.manual = 'true';
     })();
   </script>
-  <link rel="stylesheet" href="assets/style.css?v=2">
+  <link rel="stylesheet" href="assets/style.css?v=3">
   <script src="assets/site.js?v=2" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">${bi('跳至正文','Skip to content')}</a>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="index.html" aria-label="Taoran Wu">${mark}<span>Taoran Wu</span></a>
+      <a class="brand" href="index.html">Taoran Wu</a>
       <nav>
         <a href="index.html"${isHome?current:''}>${bi('首页','Home')}</a>
         <a href="publications.html"${!isHome?current:''}>${bi('论文发表','Publications')}</a>
@@ -244,4 +233,3 @@ function layout(isHome) {
 }
 write('index.html',layout(true));
 write('publications.html',layout(false));
-write('assets/mark.svg',mark.replaceAll('currentColor','#2254a4').replace('aria-hidden="true">','aria-hidden="true"><style>@media(prefers-color-scheme:dark){path{fill:#a9d0ff}}</style>'));

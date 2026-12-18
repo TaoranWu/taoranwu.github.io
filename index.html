@@ -10,7 +10,6 @@
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://taoranwu.github.io/assets/taoran-wu.webp">
   <link rel="canonical" href="https://taoranwu.github.io/">
-  <link rel="icon" href="assets/mark.svg?v=2" type="image/svg+xml">
   <script>
     (() => {
       const root = document.documentElement;
@@ -27,17 +26,14 @@
       if (theme) root.dataset.manual = 'true';
     })();
   </script>
-  <link rel="stylesheet" href="assets/style.css?v=2">
+  <link rel="stylesheet" href="assets/style.css?v=3">
   <script src="assets/site.js?v=2" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main"><span lang="zh-CN" class="zh">跳至正文</span><span lang="en" class="en">Skip to content</span></a>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="index.html" aria-label="Taoran Wu"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 48" fill="none" aria-hidden="true">
-  <path fill="currentColor" d="M6 5H43L40 15H38C39 9 37 8 32 8H27L17 38Q16 41 23 41L22 43H2L3 41Q9 41 10 38L20 8H15Q7 8 4 15H2Z"/>
-  <path fill="currentColor" d="M25 17H38L37 19Q33 19 33 21L34 35L44 17H47L49 35L57 21Q59 18 53 18L54 16H64L63 18Q61 18 59 22L47 43H44L42 25L32 43H29L27 22Q27 19 24 19Z"/>
-</svg><span>Taoran Wu</span></a>
+      <a class="brand" href="index.html">Taoran Wu</a>
       <nav>
         <a href="index.html" aria-current="page"><span lang="zh-CN" class="zh">首页</span><span lang="en" class="en">Home</span></a>
         <a href="publications.html"><span lang="zh-CN" class="zh">论文发表</span><span lang="en" class="en">Publications</span></a>
@@ -54,7 +50,6 @@
       <h1><span lang="zh-CN" class="zh">吴陶然 <span class="other-name" lang="en">Taoran Wu</span></span><span lang="en" class="en">Taoran Wu <span class="other-name" lang="zh-CN">吴陶然</span></span></h1>
       <p class="intro"><span lang="zh-CN" class="zh">你好，我是吴陶然，来自美丽而悠闲的云南大理。</span><span lang="en" class="en">Hi, I’m Taoran Wu (pronounced roughly <span class="pronunciation">“taow-rahn woo”</span>). I’m from Dali, a beautiful, laid-back city in Yunnan, China.</span></p>
       <p class="intro"><span lang="zh-CN" class="zh">我于 2022 年在北京航空航天大学获得计算机科学与技术专业学士学位，同年进入中国科学院软件研究所攻读软件工程博士学位，师从<a href="https://lcs.ios.ac.cn/~xuebai/" target="_blank" rel="noopener noreferrer" class="">薛白教授</a>。</span><span lang="en" class="en">I earned my bachelor’s degree in Computer Science and Technology at Beihang University in 2022. I’m now pursuing a PhD in Software Engineering at the Institute of Software, Chinese Academy of Sciences, advised by <a href="https://lcs.ios.ac.cn/~xuebai/" target="_blank" rel="noopener noreferrer" class="">Prof. Bai Xue</a>.</span></p>
-      <p class="intro"><span lang="zh-CN" class="zh">我的研究结合形式化方法、控制理论与机器学习，关注自主系统的安全性。</span><span lang="en" class="en">My research combines formal methods, control theory and machine learning to make autonomous systems safer.</span></p>
       <div class="links">
         <a href="mailto:wutr@ios.ac.cn"><svg aria-hidden="true" class="icon icon-mail" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>wutr@ios.ac.cn</a>
         <a href="https://scholar.google.com/citations?user=IxOQoFMAAAAJ" target="_blank" rel="noopener noreferrer" class="scholar"><svg aria-hidden="true" class="icon icon-scholar" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m1 9 11-5L23 9l-11 5z" fill="currentColor"/><path d="M5.5 12.8v4q6.5 4.5 13 0v-4M22.5 10v6.5"/></svg>Google Scholar</a>
@@ -62,75 +57,41 @@
     </div>
     <div class="portrait"><svg class="field" viewBox="-245 -202 490 404" fill="none" aria-hidden="true">
   <defs>
-    <pattern id="dots" x="-2" y="-2" width="14" height="14" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="currentColor"/>
-    </pattern>
-    <radialGradient id="veil"><stop stop-color="white"/><stop offset=".66" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
-    <mask id="fade"><ellipse rx="245" ry="202" fill="url(#veil)"/></mask>
+    <linearGradient id="stream" x1="0" y1="0" x2="1" y2=".4">
+      <stop stop-color="var(--point)"/>
+      <stop offset=".55" stop-color="currentColor"/>
+      <stop offset="1" stop-color="var(--accent)"/>
+    </linearGradient>
+    <radialGradient id="wash">
+      <stop offset=".5" stop-color="currentColor" stop-opacity=".1"/>
+      <stop offset="1" stop-color="currentColor" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect x="-245" y="-202" width="490" height="404" fill="url(#dots)" mask="url(#fade)" opacity=".32"/>
-  <g transform="rotate(-16) scale(1 .79)">
-    <g fill="currentColor" stroke="currentColor">
-      <circle cx="-154.81" cy="85.81" r="11" stroke-width="1.8" stroke-opacity="0.97" fill-opacity="0.14"/>
-      <circle cx="-163.47" cy="67.86" r="11.68" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="-170.07" cy="49.06" r="12.35" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="-174.5" cy="29.63" r="13.03" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="-176.73" cy="9.82" r="13.7" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="-176.71" cy="-10.1" r="14.38" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="-174.46" cy="-29.91" r="15.06" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="-169.99" cy="-49.33" r="15.73" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="-163.37" cy="-68.12" r="16.41" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="-154.67" cy="-86.06" r="17.08" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="-144.02" cy="-102.9" r="17.76" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="-131.54" cy="-118.44" r="18.44" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="-117.39" cy="-132.47" r="19.11" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="-101.75" cy="-144.83" r="19.79" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="-84.83" cy="-155.35" r="20.46" stroke-width="1.8" stroke-opacity="0.97" fill-opacity="0.14"/>
-      <circle cx="-66.83" cy="-163.9" r="21.14" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="-47.98" cy="-170.37" r="21.81" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="-28.52" cy="-174.69" r="22.49" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="-8.7" cy="-176.79" r="23.17" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="11.23" cy="-176.64" r="23.84" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="31.01" cy="-174.26" r="24.52" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="50.41" cy="-169.67" r="25.19" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="69.16" cy="-162.93" r="25.87" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="87.04" cy="-154.12" r="26.55" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="103.81" cy="-143.36" r="27.22" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="119.27" cy="-130.78" r="27.9" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="133.21" cy="-116.55" r="28.57" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="145.47" cy="-100.83" r="29.25" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="155.88" cy="-83.84" r="29.93" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="164.32" cy="-65.78" r="30.6" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="170.67" cy="-46.9" r="31.28" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="174.86" cy="-27.41" r="31.95" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="176.84" cy="-7.58" r="32.63" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="176.57" cy="12.35" r="33.31" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="174.06" cy="32.12" r="33.98" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="169.35" cy="51.48" r="34.66" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="162.49" cy="70.19" r="35.33" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="153.57" cy="88.01" r="36.01" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="142.7" cy="104.72" r="36.68" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="130.02" cy="120.1" r="37.36" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="115.7" cy="133.95" r="38.04" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="99.91" cy="146.11" r="38.71" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="82.85" cy="156.41" r="39.39" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="64.74" cy="164.74" r="40.06" stroke-width="1" stroke-opacity="0.45" fill-opacity="0.028"/>
-      <circle cx="45.81" cy="170.97" r="40.74" stroke-width="1.8" stroke-opacity="0.97" fill-opacity="0.14"/>
+  <g transform="rotate(-18) scale(1 .825)">
+    <circle r="233" fill="url(#wash)"/>
+    <g stroke="url(#stream)">
+      <path d="M-115.09 127.82C-132.55 110.94 -146.23 90.45 -155.07 68.23C-163.91 46.01 -167.9 22.07 -166.83 -1.46C-165.76 -24.99 -159.65 -48.09 -149.17 -68.77C-138.69 -89.45 -123.85 -107.71 -106.07 -122.02C-88.29 -136.33 -67.59 -146.7 -45.85 -152.34C-24.11 -157.98 -1.35 -158.91 20.43 -155.17C42.21 -151.43 62.99 -143.05 81 -130.89C99.01 -118.73 114.24 -102.81 125.47 -84.63C136.7 -66.45 143.91 -46.02 146.62 -25.19C149.33 -4.36 147.53 16.85 141.53 36.6C135.53 56.35 125.34 74.62 111.99 89.88C98.64 105.14 82.14 117.38 64.02 125.65" stroke-width="1.25" opacity="0.68"/>
+      <path d="M-116.26 129.12C-134.04 112.24 -148.09 91.65 -157.26 69.2C-166.43 46.75 -170.72 22.48 -169.87 -1.48C-169.02 -25.44 -163.02 -49.06 -152.51 -70.31C-142 -91.56 -127.01 -110.41 -108.91 -125.29C-90.81 -140.17 -69.63 -151.06 -47.28 -157.11C-24.93 -163.16 -1.43 -164.37 21.16 -160.74C43.75 -157.11 65.42 -148.66 84.3 -136.22C103.18 -123.78 119.25 -107.37 131.2 -88.5C143.15 -69.63 150.97 -48.32 154.07 -26.47C157.17 -4.62 155.55 17.73 149.47 38.66C143.39 59.59 132.86 79.05 118.89 95.42C104.92 111.79 87.54 125.05 68.33 134.11" stroke-width="0.9" opacity="0.42"/>
+      <path d="M-117.43 130.42C-135.54 113.53 -149.96 92.83 -159.46 70.16C-168.96 47.49 -173.55 22.88 -172.91 -1.51C-172.27 -25.9 -166.39 -50.04 -155.86 -71.85C-145.33 -93.66 -130.17 -113.11 -111.75 -128.55C-93.33 -143.99 -71.68 -155.41 -48.72 -161.87C-25.76 -168.33 -1.51 -169.84 21.9 -166.32C45.31 -162.8 67.86 -154.27 87.6 -141.55C107.34 -128.83 124.26 -111.92 136.93 -92.36C149.6 -72.8 158.02 -50.61 161.51 -27.75C165 -4.89 163.57 18.61 157.41 40.71C151.25 62.81 140.38 83.48 125.8 100.96C111.22 118.44 92.95 132.71 72.64 142.57" stroke-width="0.9" opacity="0.42"/>
+      <path d="M-118.6 131.72C-137.04 114.83 -151.81 94.02 -161.65 71.13C-171.49 48.24 -176.38 23.28 -175.95 -1.54C-175.52 -26.36 -169.76 -51.03 -159.21 -73.4C-148.66 -95.77 -133.33 -115.82 -114.59 -131.82C-95.85 -147.82 -73.72 -159.77 -50.15 -166.64C-26.58 -173.51 -1.59 -175.3 22.63 -171.89C46.85 -168.48 70.28 -159.89 90.89 -146.88C111.5 -133.87 129.27 -116.48 142.67 -96.23C156.07 -75.98 165.08 -52.9 168.96 -29.03C172.84 -5.16 171.6 19.48 165.36 42.76C159.12 66.04 147.89 87.91 132.7 106.5C117.51 125.09 98.36 140.37 76.95 151.03" stroke-width="0.9" opacity="0.42"/>
+      <path d="M-119.77 133.02C-138.54 116.12 -153.67 95.2 -163.84 72.09C-174.01 48.98 -179.21 23.69 -178.99 -1.56C-178.77 -26.81 -173.13 -52.01 -162.56 -74.94C-151.99 -97.87 -136.49 -118.52 -117.43 -135.09C-98.37 -151.66 -75.77 -164.13 -51.59 -171.41C-27.41 -178.69 -1.68 -180.77 23.36 -177.47C48.4 -174.17 72.72 -165.5 94.19 -152.21C115.66 -138.92 134.28 -121.04 148.4 -100.1C162.52 -79.16 172.13 -55.2 176.41 -30.31C180.69 -5.42 179.62 20.37 173.3 44.82C166.98 69.27 155.41 92.35 139.6 112.04C123.79 131.73 103.76 148.03 81.26 159.49" stroke-width="1.8" opacity="0.93"/>
+      <path d="M-120.95 134.32C-140.04 117.42 -155.53 96.4 -166.03 73.06C-176.53 49.72 -182.04 24.09 -182.03 -1.59C-182.02 -27.27 -176.5 -52.98 -165.91 -76.48C-155.32 -99.98 -139.66 -121.23 -120.28 -138.36C-100.9 -155.49 -77.81 -168.48 -53.02 -176.17C-28.23 -183.86 -1.75 -186.23 24.1 -183.04C49.95 -179.85 75.15 -171.11 97.49 -157.54C119.83 -143.97 139.28 -125.58 154.13 -103.96C168.98 -82.34 179.19 -57.49 183.86 -31.59C188.53 -5.69 187.64 21.25 181.24 46.87C174.84 72.49 162.92 96.78 146.5 117.58C130.08 138.38 109.18 155.68 85.58 167.95" stroke-width="0.9" opacity="0.42"/>
+      <path d="M-122.12 135.62C-141.54 118.71 -157.39 97.58 -168.23 74.02C-179.07 50.46 -184.87 24.49 -185.07 -1.62C-185.27 -27.73 -179.87 -53.97 -169.25 -78.03C-158.63 -102.09 -142.82 -123.94 -123.12 -141.63C-103.42 -159.32 -79.86 -172.84 -54.46 -180.94C-29.06 -189.04 -1.84 -191.7 24.83 -188.62C51.5 -185.54 77.59 -176.72 100.79 -162.87C123.99 -149.02 144.29 -130.14 159.86 -107.83C175.43 -85.52 186.25 -59.79 191.31 -32.87C196.37 -5.95 195.67 22.13 189.18 48.93C182.69 75.73 170.43 101.21 153.4 123.12C136.37 145.03 114.58 163.34 89.89 176.41" stroke-width="0.9" opacity="0.42"/>
+      <path d="M-123.29 136.92C-143.04 120.01 -159.25 98.77 -170.42 74.99C-181.59 51.21 -187.71 24.91 -188.12 -1.64C-188.53 -28.19 -183.24 -54.95 -172.6 -79.57C-161.96 -104.19 -145.98 -126.64 -125.96 -144.9C-105.94 -163.16 -81.9 -177.2 -55.89 -185.7C-29.88 -194.2 -1.91 -197.16 25.57 -194.19C53.05 -191.22 80.02 -182.34 104.09 -168.2C128.16 -154.06 149.3 -134.69 165.59 -111.69C181.88 -88.69 193.31 -62.08 198.76 -34.15C204.21 -6.22 203.7 23.01 197.13 50.98C190.56 78.95 177.95 105.64 160.3 128.66C142.65 151.68 119.99 171.01 94.2 184.87" stroke-width="0.9" opacity="0.42"/>
+      <path d="M-124.46 138.22C-144.54 121.3 -161.11 99.96 -172.61 75.95C-184.11 51.94 -190.54 25.31 -191.16 -1.67C-191.78 -28.65 -186.61 -55.93 -175.95 -81.11C-165.29 -106.29 -149.14 -129.35 -128.8 -148.17C-108.46 -166.99 -83.94 -181.56 -57.32 -190.47C-30.7 -199.38 -2 -202.63 26.3 -199.77C54.6 -196.91 82.46 -187.95 107.39 -173.53C132.32 -159.11 154.3 -139.25 171.32 -115.56C188.34 -91.87 200.36 -64.38 206.21 -35.43C212.06 -6.48 211.72 23.88 205.07 53.03C198.42 82.18 185.47 110.07 167.21 134.2C148.95 158.33 125.39 178.67 98.51 193.33" stroke-width="1.25" opacity="0.68"/>
     </g>
-    <g stroke="currentColor" stroke-width="1.3">
-      <path d="M-145.19 80.48L-148.76 72.98L-151.95 65.33L-154.76 57.53L-157.15 49.63L-159.15 41.63L-160.74 33.55L-161.92 25.41L-162.68 17.25L-163.05 9.06L-163 0.89L-162.53 -7.25L-161.68 -15.35L-160.4 -23.38L-158.73 -31.32L-156.67 -39.15L-154.23 -46.85L-151.41 -54.41L-148.22 -61.8L-144.67 -69.02L-140.77 -76.03L-136.53 -82.82L-131.97 -89.38L-127.09 -95.7L-121.91 -101.74L-116.44 -107.51L-110.71 -112.99L-104.72 -118.17L-98.48 -123.03L-92.03 -127.56L-85.36 -131.76L-78.51 -135.6L-71.49 -139.09L-64.31 -142.23L-57.01 -144.98L-49.58 -147.37L-42.07 -149.38L-34.47 -150.99L-26.81 -152.24L-19.12 -153.09L-11.41 -153.55L-3.71 -153.64L3.98 -153.33L11.62 -152.64L19.21 -151.57L26.71 -150.12L34.12 -148.3L41.43 -146.12L48.59 -143.58L55.61 -140.69L62.46 -137.46L69.12 -133.89L75.58 -130.01L81.83 -125.81L87.85 -121.31L93.62 -116.54L99.13 -111.47L104.38 -106.16L109.34 -100.6L114.01 -94.81L118.37 -88.8L122.42 -82.6L126.13 -76.22L129.52 -69.66L132.57 -62.96L135.28 -56.14L137.64 -49.19L139.65 -42.15L141.29 -35.04L142.57 -27.87L143.49 -20.66L144.05 -13.42L144.24 -6.18L144.07 1.04L143.53 8.24L142.64 15.38L141.4 22.45L139.8 29.43L137.87 36.32L135.59 43.08L132.99 49.71L130.06 56.18L126.81 62.49L123.26 68.61L119.42 74.54L115.3 80.24L110.88 85.73L106.23 90.97L101.33 95.97L96.19 100.7L90.83 105.16L85.27 109.34L79.52 113.23L73.59 116.81L67.51 120.08L61.28 123.05L54.93 125.68L48.46 127.99L41.9 129.97L35.27 131.62" opacity=".42"/>
-      <path d="M-164.43 91.14L-169.06 82.94L-173.27 74.49L-177.06 65.83L-180.41 56.97L-183.33 47.95L-185.8 38.77L-187.8 29.47L-189.34 20.07L-190.41 10.58L-191 1.05L-191.11 -8.53L-190.74 -18.11L-189.9 -27.68L-188.57 -37.2L-186.77 -46.67L-184.49 -56.05L-181.73 -65.31L-178.52 -74.44L-174.83 -83.4L-170.71 -92.19L-166.13 -100.78L-161.13 -109.14L-155.71 -117.24L-149.87 -125.08L-143.64 -132.63L-137.03 -139.87L-130.06 -146.77L-122.74 -153.33L-115.09 -159.52L-107.12 -165.34L-98.87 -170.76L-90.33 -175.75L-81.55 -180.33L-72.53 -184.46L-63.3 -188.15L-53.89 -191.36L-44.31 -194.13L-34.59 -196.4L-24.76 -198.17L-14.83 -199.47L-4.83 -200.26L5.2 -200.55L15.26 -200.34L25.29 -199.63L35.31 -198.4L45.26 -196.68L55.13 -194.46L64.89 -191.74L74.51 -188.53L83.98 -184.84L93.26 -180.67L102.34 -176.03L111.19 -170.95L119.77 -165.41L128.1 -159.44L136.11 -153.05L143.8 -146.26L151.18 -139.08L158.17 -131.53L164.79 -123.64L171.02 -115.4L176.85 -106.86L182.24 -98.02L187.19 -88.9L191.68 -79.54L195.7 -69.95L199.25 -60.15L202.31 -50.18L204.85 -40.05L206.89 -29.78L208.43 -19.42L209.44 -8.98L209.93 1.52L209.89 12.04L209.32 22.56L208.22 33.05L206.6 43.49L204.45 53.86L201.79 64.12L198.61 74.23L194.92 84.2L190.73 93.99L186.06 103.55L180.88 112.9L175.26 121.98L169.18 130.79L162.65 139.29L155.69 147.45L148.33 155.28L140.57 162.74L132.43 169.8L123.94 176.47L115.11 182.71L105.97 188.5L96.54 193.83L86.83 198.7L76.88 203.07L66.72 206.95L56.35 210.32" opacity=".42"/>
-    </g>
-    <path d="M-154.81 85.81L-158.91 77.96L-162.61 69.91L-165.91 61.68L-168.78 53.3L-171.24 44.79L-173.27 36.16L-174.86 27.44L-176.01 18.66L-176.73 9.82L-177 0.97L-176.82 -7.89L-176.21 -16.73L-175.15 -25.53L-173.65 -34.26L-171.72 -42.91L-169.36 -51.45L-166.57 -59.86L-163.37 -68.12L-159.75 -76.21L-155.74 -84.11L-151.33 -91.8L-146.55 -99.26L-141.4 -106.47L-135.89 -113.41L-130.04 -120.07L-123.87 -126.43L-117.39 -132.47L-110.61 -138.18L-103.56 -143.54L-96.24 -148.55L-88.69 -153.18L-80.91 -157.42L-72.93 -161.28L-64.77 -164.72L-56.44 -167.76L-47.98 -170.37L-39.39 -172.56L-30.7 -174.32L-21.94 -175.63L-13.12 -176.51L-4.27 -176.95L4.59 -176.94L13.44 -176.49L22.25 -175.6L31.01 -174.26L39.69 -172.49L48.28 -170.29L56.74 -167.66L65.06 -164.61L73.22 -161.15L81.19 -157.28L88.96 -153.02L96.51 -148.38L103.81 -143.36L110.86 -137.99L117.62 -132.26L124.09 -126.21L130.26 -119.84L136.09 -113.17L141.58 -106.22L146.72 -99L151.49 -91.54L155.88 -83.84L159.88 -75.93L163.48 -67.84L166.67 -59.57L169.45 -51.15L171.8 -42.61L173.71 -33.96L175.19 -25.22L176.24 -16.42L176.84 -7.58L177 1.28L176.71 10.14L175.98 18.97L174.81 27.75L173.2 36.46L171.16 45.09L168.69 53.6L165.8 61.97L162.49 70.19L158.77 78.24L154.66 86.08L150.15 93.72L145.28 101.11L140.03 108.26L134.44 115.13L128.51 121.71L122.26 127.99L115.7 133.95L108.85 139.57L101.73 144.85L94.35 149.76L86.74 154.29L78.91 158.44L70.88 162.19L62.67 165.53L54.31 168.46L45.81 170.97" stroke="var(--accent)" stroke-width="1.65" stroke-linecap="round" stroke-dasharray="4 5"/>
-    <g fill="var(--accent)">
-      <path d="M-5 -6L7 0 -5 6 -2 0Z" transform="translate(-175.86 -20.04) rotate(276.5)"/><path d="M-5 -6L7 0 -5 6 -2 0Z" transform="translate(18.38 -176.04) rotate(365.96)"/><path d="M-5 -6L7 0 -5 6 -2 0Z" transform="translate(176.45 -13.95) rotate(445.48)"/><path d="M-5 -6L7 0 -5 6 -2 0Z" transform="translate(121.61 128.6) rotate(496.6)"/>
-      <circle cx="-154.81" cy="85.81" r="4.5"/><circle cx="-84.83" cy="-155.35" r="4.5"/><circle cx="45.81" cy="170.97" r="4.5"/>
-    </g>
-  </g>
-  <g class="math" fill="var(--accent)" text-anchor="middle">
-    <text x="-150" y="143">X₀</text>
-    <text x="-166" y="-116">R(t₁)</text>
-    <text x="114" y="175">R(t₂)</text>
+    <circle cx="-119.77" cy="133.02" r="7" fill="var(--bg)" fill-opacity=".92"/><circle cx="-119.77" cy="133.02" r="7" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-opacity="0.84" stroke-width="1.15"/>
+    <circle cx="-119.77" cy="133.02" r="5" fill="var(--accent)" stroke="var(--bg)" stroke-width="1.6"/>
+    <circle cx="-177.55" cy="-22.71" r="12.89" fill="currentColor" fill-opacity="0.047" stroke="currentColor" stroke-opacity="0.43" stroke-width="1.15"/>
+    <circle cx="-177.55" cy="-22.71" r="3.5" fill="var(--accent)" stroke="var(--bg)" stroke-width="1.6"/>
+    <circle cx="-74.26" cy="-162.87" r="19.08" fill="currentColor" fill-opacity="0.047" stroke="currentColor" stroke-opacity="0.43" stroke-width="1.15"/>
+    <circle cx="-74.26" cy="-162.87" r="3.5" fill="var(--accent)" stroke="var(--bg)" stroke-width="1.6"/>
+    <circle cx="106.72" cy="-143.7" r="25.59" fill="currentColor" fill-opacity="0.047" stroke="currentColor" stroke-opacity="0.43" stroke-width="1.15"/>
+    <circle cx="106.72" cy="-143.7" r="3.5" fill="var(--accent)" stroke="var(--bg)" stroke-width="1.6"/>
+    <circle cx="177.38" cy="24.01" r="32.09" fill="currentColor" fill-opacity="0.047" stroke="currentColor" stroke-opacity="0.43" stroke-width="1.15"/>
+    <circle cx="177.38" cy="24.01" r="3.5" fill="var(--accent)" stroke="var(--bg)" stroke-width="1.6"/>
+    <circle cx="81.26" cy="159.49" r="37.98" fill="var(--bg)" fill-opacity=".92"/><circle cx="81.26" cy="159.49" r="37.98" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-opacity="0.84" stroke-width="1.15"/>
+    <circle cx="81.26" cy="159.49" r="5" fill="var(--accent)" stroke="var(--bg)" stroke-width="1.6"/>
   </g>
 </svg>
       <div class="photo"><img width="780" height="1098" src="assets/taoran-wu.webp" alt="Taoran Wu · 吴陶然" fetchpriority="high"></div>
@@ -194,7 +155,6 @@
       <p class="details">International Symposium on Formal Methods · <a href="https://asag-iscas.github.io/docs.pybdr/" target="_blank" rel="noopener noreferrer" class=""><span lang="zh-CN" class="zh">工具文档</span><span lang="en" class="en">Docs</span></a></p>
     </div>
   </article>
-    <p class="equal-note"><sup>*</sup> <span lang="zh-CN" class="zh">共同第一作者</span><span lang="en" class="en">These authors contributed equally and share first authorship.</span></p>
   </section>
   <section class="block tools">
     <div class="section-head"><h2><span lang="zh-CN" class="zh">开源工具</span><span lang="en" class="en">Open-Source Tools</span></h2></div>
@@ -204,10 +164,8 @@
         <figcaption><span lang="zh-CN" class="zh">Lotka–Volterra 模型</span><span lang="en" class="en">Lotka–Volterra model</span></figcaption>
       </figure>
       <div>
-        <h3><a href="https://asag-iscas.github.io/docs.pybdr/" target="_blank" rel="noopener noreferrer" class="">PyBDR <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
-        <p><span lang="zh-CN" class="zh">我们开发了开源 Python 工具包 PyBDR，用于计算和可视化非线性系统的可达集。它通过跟踪初始集合边界的演化，减小长时间计算中累积的近似误差。</span><span lang="en" class="en">We developed PyBDR, an open-source Python toolkit for computing and visualizing reachable sets of nonlinear systems. Tracking the boundary of the initial set can reduce the approximation errors that accumulate over long time horizons.</span></p>
-        <p class="comparison"><span lang="zh-CN" class="zh">在这个 Lotka–Volterra 模型示例中，蓝色表示采用边界分析后的结果，橙色表示基准方法的结果。蓝色区域更小，对可达集的估计也更精确。</span><span lang="en" class="en">In this Lotka–Volterra example, boundary analysis (blue) gives a tighter enclosure of the reachable states than the baseline method (orange).</span></p>
-        <a href="https://asag-iscas.github.io/docs.pybdr/" target="_blank" rel="noopener noreferrer" class="docs"><span lang="zh-CN" class="zh">查看 PyBDR 文档</span><span lang="en" class="en">Explore the documentation</span> <svg aria-hidden="true" class="icon icon-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12h19m-7-7 7 7-7 7"/></svg></a>
+        <h3><a href="https://asag-iscas.github.io/docs.pybdr/" target="_blank" rel="noopener noreferrer" class=""><span lang="zh-CN" class="zh">PyBDR · 基于集合边界分析的 Python 可达性工具包</span><span lang="en" class="en">PyBDR · Boundary-Based Reachability Analysis in Python</span> <svg aria-hidden="true" class="icon icon-external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+        <p><span lang="zh-CN" class="zh">我们开发的 PyBDR 可以计算并可视化非线性系统的可达集。通过跟踪初始集合边界的演化，它能减小长时间计算中累积的近似误差。</span><span lang="en" class="en">We developed PyBDR to compute and visualize the states a nonlinear system can reach. By tracking how the boundary of the initial set evolves, PyBDR can reduce the approximation errors that accumulate over time.</span></p>
       </div>
     </div>
   </section>
