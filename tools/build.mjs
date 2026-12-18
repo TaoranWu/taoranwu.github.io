@@ -43,12 +43,12 @@ function paper(p, featured = false) {
 }
 
 const interests = [
-  ['安全控制与可达性分析', 'Safe Control & Reachability',
-   '研究动态系统的演化规律，以及如何在满足安全约束的同时实现控制目标。',
-   'Designing safe controllers and studying which states a system can reach.'],
-  ['数据驱动的安全验证', 'Data-Driven Verification',
-   '从观测数据中推断系统的安全性，并量化其中的不确定性。',
-   'Using data to assess the safety of systems we cannot fully model.'],
+  ['形式化验证与控制', 'Formal Verification & Control',
+   '通过可达性分析等形式化方法，验证动态系统的安全性并设计安全控制器。',
+   'Using reachability analysis and other formal methods to verify safety and synthesize controllers.'],
+  ['数据驱动的验证与控制', 'Data-Driven Verification & Control',
+   '在系统动力学存在不确定性时，利用观测数据验证安全性并设计控制器。',
+   'Verifying safety and designing controllers from data when system dynamics are uncertain.'],
   ['可信机器学习与安全强化学习', 'Trustworthy AI & Safe RL',
    '研究机器学习模型的可靠性和智能体在不确定环境中的安全决策。',
    'Building learning systems that make safe, reliable decisions under uncertainty.']
@@ -146,7 +146,26 @@ const home = `
       <h3>${bi('审稿人','Reviewer')}</h3>
       <p>${bi('ICLR、IEEE L-CSS、IEEE CDC、ACC 等会议和期刊','ICLR, IEEE Control Systems Letters (L-CSS), IEEE CDC, ACC and other venues')}</p>
     </section>
-  </div>`;
+  </div>
+  <details id="visitors">
+    <summary>${icon('language')}${bi('访客地图','Visitor Map')}<small>${bi('近 30 天','Last 30 days')}</small></summary>
+    <div class="map-body">
+      <div class="world">
+        <canvas width="360" height="360" tabindex="0" role="img" data-cn="三维访客地图，拖动或使用方向键旋转" data-en="Visitor globe. Drag or use arrow keys to rotate." aria-describedby="visitor-total"></canvas>
+        <button type="button" class="spin" hidden>
+          <span class="pause">${bi('暂停旋转','Pause rotation')}</span>
+          <span class="play">${bi('开始旋转','Start rotation')}</span>
+        </button>
+      </div>
+      <div class="map-stats">
+        <h3 id="visitor-total" role="status">${bi('正在加载访客统计…','Loading visitor counts…')}</h3>
+        <ol class="places"></ol>
+        <p>${bi('每小时汇总一次首页访问，按 IP 估算所在国家或地区。','Homepage views are aggregated hourly by country or region, estimated from IP addresses.')}</p>
+        <p>${bi('公开统计','Public statistics')} · ${ext('https://librecounter.org/taoranwu.github.io/show','LibreCounter '+icon('external'))}</p>
+      </div>
+    </div>
+  </details>
+  <noscript><img src="https://librecounter.org/counter.svg" alt="" referrerpolicy="origin" width="1" height="1"></noscript>`;
 
 const years = [...new Set(papers.map(p=>p.year))].sort((a,b)=>b-a);
 const publications = `
@@ -204,8 +223,8 @@ function layout(isHome) {
       if (theme) root.dataset.manual = 'true';
     })();
   </script>
-  <link rel="stylesheet" href="assets/style.css?v=3">
-  <script src="assets/site.js?v=2" defer></script>
+  <link rel="stylesheet" href="assets/style.css?v=4">
+  <script src="assets/site.js?v=2" defer></script>${isHome?'\n  <script defer src="assets/visitors.js?v=1"></script>\n  <noscript><style>#visitors {display:none}</style></noscript>':''}
 </head>
 <body id="top">
   <a class="skip" href="#main">${bi('跳至正文','Skip to content')}</a>
