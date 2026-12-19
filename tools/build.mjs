@@ -49,7 +49,7 @@ const interests = [
   ['数据驱动的验证与控制', 'Data-Driven Verification & Control',
    '利用观测数据设计控制器，并为系统安全性验证提供 PAC 保证。',
    'Using data to design controllers and verify system safety with PAC guarantees.'],
-  ['可信机器学习与安全强化学习', 'Trustworthy AI & Safe RL',
+  ['可信人工智能与安全强化学习', 'Trustworthy AI & Safe RL',
    '研究机器学习模型的可靠性和智能体在不确定环境中的安全决策。',
    'Building learning systems that make safe, reliable decisions under uncertainty.']
 ];
@@ -80,7 +80,7 @@ const home = `
     <div class="identity">
       <h1>${bi('吴陶然 <span class="other-name" lang="en">Taoran Wu</span>', 'Taoran Wu <span class="other-name" lang="zh-CN">吴陶然</span>')}</h1>
       <p class="intro">${bi(
-        '你好，我是吴陶然，来自美丽而悠闲的云南大理。',
+        '你好，我是吴陶然，来自美丽的云南大理。',
         'Hi, I’m Taoran Wu (pronounced roughly <span class="pronunciation">“taow-rahn woo”</span>). I’m from Dali, a beautiful, laid-back city in Yunnan, China.'
       )}</p>
       <p class="intro">${bi(
