@@ -43,15 +43,15 @@ function paper(p, featured = false) {
 }
 
 const interests = [
-  ['形式化方法', 'Formal Verification & Control',
+  ['形式化方法', 'Formal Methods',
    '通过数学建模与严谨推理，得出具有理论保证的可信结论。',
-   'Using barrier certificates and other formal methods to verify safety and synthesize controllers.'],
+   'Using mathematical models and rigorous reasoning to derive trustworthy results with theoretical guarantees.'],
   ['数据驱动的验证与控制', 'Data-Driven Verification & Control',
    '利用观测数据设计控制器，并为系统安全性验证提供 PAC 保证。',
    'Using data to design controllers and verify system safety with PAC guarantees.'],
   ['可信人工智能与安全强化学习', 'Trustworthy AI & Safe RL',
    '研究如何刻画、评估和保障人工智能系统的安全性与可信性。',
-   'Building learning systems that make safe, reliable decisions under uncertainty.']
+   'Studying how to characterize, assess and ensure the safety and trustworthiness of AI systems.']
 ];
 const awards = [
   [2025,'王希季奖学金','Wang Xiji Scholarship'],
